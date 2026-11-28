@@ -1,10 +1,10 @@
 {
-  "versionCode": 275,
-  "versionName": "1.0.275",
-  "publishedAt": "2026-11-28T01:58:56.873Z",
-  "notes": "Licenca presa ao aparelho corrigida (comparacao de bytes) + ordem das fileiras igual a numeracao",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=275",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=275",
-  "sha256": "9CB7CC93C6959F594E30DFCCC8F3FC069E2F5692946388C131DD44493DE85BA6",
-  "sha256Test": "399A3102B3BA9C2CE88E4CCF6E43C21E1480D1263F794958AEFDD30A98E34AF2"
+  "versionCode": 301,
+  "versionName": "1.0.301",
+  "publishedAt": "2026-11-28T23:48:54.890Z",
+  "notes": "VOD do Tomate (1.035 animes, 28.359 eps) + fonte indicada e troca automatica por travamento/gargalo + navegacao circular nas fileiras",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=301",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=301",
+  "sha256": "15511CB09F11C7ACE3D7E1092084119DC6ACF45A126924BA42505079C036293B",
+  "sha256Test": "73E052F8E3AF6D0BC598617D1C139F22786D65594A56A43899A7C5CFB73BEF86"
 }
