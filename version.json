@@ -1,10 +1,10 @@
 {
-  "versionCode": 318,
-  "versionName": "1.0.318",
-  "publishedAt": "2026-11-29T06:33:33.317Z",
-  "notes": "Tela do titulo: foco nao escapa mais (Some/nao aperta corrigido); Dublado/Legendado e Temporadas mantem o foco no botao; cima/baixo travados nas pontas",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=318",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=318",
-  "sha256": "ED18B041A9A3313B2E31167AFFC05CE5B256D7D08EEBABA59EC8FBB72F37B843",
-  "sha256Test": "8049AD7B44775DD531570B6270CCAC954A03D06B986E2225E15FD7B030C42CB9"
+  "versionCode": 319,
+  "versionName": "1.0.319",
+  "publishedAt": "2026-11-29T15:47:05.188Z",
+  "notes": "Tela de ativacao remodelada (codigo do aparelho em destaque, campo com formato NYX correto) + licenca v5 por venda",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=319",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=319",
+  "sha256": "177DFACF5E9594BC7F5F03AC94E6F9F217E2A764D2F43FB000FC9D0ED774A8FF",
+  "sha256Test": "1B3B28811B16C84AD206C00045B24D7A7D4B0EE8930168571D96AC3C65C81920"
 }
