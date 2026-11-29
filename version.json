@@ -1,10 +1,10 @@
 {
-  "versionCode": 308,
-  "versionName": "1.0.308",
-  "publishedAt": "2026-11-29T03:25:12.080Z",
-  "notes": "Player: controles somem em 5s e voltam com tecla/toque; toque nao atravessa mais para a tela de tras (video nao reinicia)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=308",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=308",
-  "sha256": "F427BAEC062C353AB495EB17EA80A0803F42D532485B2F7F758AA0A5BB58F1C5",
-  "sha256Test": "DD130AEB2B5642D312AF606B073EECEF952807F9AB4EDA56173A806B5BE95BEC"
+  "versionCode": 310,
+  "versionName": "1.0.310",
+  "publishedAt": "2026-11-29T03:45:15.127Z",
+  "notes": "Navegacao D-pad: barra superior independente (seta direita troca categoria sem pular pro conteudo; seta baixo entra; seta cima volta pro item da categoria)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=310",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=310",
+  "sha256": "0A88B9C847862A0F20ED6610117EF481442F5963D16FB66A9F08106BB189ADBA",
+  "sha256Test": "B5B66985CBD512181F6F59FA49A0AA73ADADD2F28D830CED5C95DC7A67FCEFCD"
 }
