@@ -1,10 +1,10 @@
 {
-  "versionCode": 314,
-  "versionName": "1.0.314",
-  "publishedAt": "2026-11-29T05:30:30.386Z",
-  "notes": "Troca de fonte na reproducao: selo no canto (sem tela cheia) + loop 8/8 volta pra 1/8 + nota por fonte (60s/240s +1, troca -1) ordenando a fila; sem fonte viva fecha o canal",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=314",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=314",
-  "sha256": "D4A6BDC263A6BDA64F3A8E1DF99878EEDA83C2DC238A5D2F6344DA89CC1D156A",
-  "sha256Test": "A206B42E5D6A9C045C16CD0FCBE4F72BB52EC5C734E4A34D174F12872757838C"
+  "versionCode": 315,
+  "versionName": "1.0.315",
+  "publishedAt": "2026-11-29T05:41:11.118Z",
+  "notes": "Etiqueta da fonte mostra a qualidade: FONTE 2/8 . 1080p (atualiza ao trocar de fonte)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=315",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=315",
+  "sha256": "A1A8CC52F0F3EDE789F1F50002723DC8CFFB2E9BC43C130674B35E9918C28743",
+  "sha256Test": "F48C1AB3CE620FFE8765B2D1177C30E5C246BE60F08914F11848032CB9F6E59C"
 }
