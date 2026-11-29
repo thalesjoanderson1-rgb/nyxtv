@@ -1,10 +1,10 @@
 {
-  "versionCode": 303,
-  "versionName": "1.0.303",
-  "publishedAt": "2026-11-29T02:20:39.958Z",
-  "notes": "Animes: 2.009 titulos do animesonlinecc com 39.684 episodios (Dublado 125 / Legendado 1.876) + VOD 38.126 filmes e series",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=303",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=303",
-  "sha256": "E36150F0E28084320E3149E0DBD2972CD193534AFD3A449F7E437E49C222B4B0",
-  "sha256Test": "D723029A6F9ACE18E2561176E4DC541050A5FC31B4D89318FCCC3840A56FD964"
+  "versionCode": 305,
+  "versionName": "1.0.305",
+  "publishedAt": "2026-11-29T02:38:45.191Z",
+  "notes": "Tela do titulo: barra unica (Assistir/Dublado/Legendado), sem botao voltar, episodios com numero grande. Player: barra grossa, icones vetoriais ⏪⏸⏩, tempo a direita, dica some em 5s",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=305",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=305",
+  "sha256": "1AA9C6411960D3BBC1C7A6B1FD5103192009BB9E8310B76CCC10835C7C53F835",
+  "sha256Test": "23309125AE95BBCF04B91E2E03D5844700264B925DEE259A5A6EA2BBD16E42C9"
 }
