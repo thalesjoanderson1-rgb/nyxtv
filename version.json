@@ -1,10 +1,10 @@
 {
-  "versionCode": 302,
-  "versionName": "1.0.302",
-  "publishedAt": "2026-11-29T01:32:43.905Z",
-  "notes": "VOD novo (38.126 titulos: 30.009 filmes, 7.893 series com 258 mil episodios, 226 animes) + Tomate removido + jogos viraram fonte de canal + player com FONTE x/y e troca por travamento",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=302",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=302",
-  "sha256": "A7A44D4C7D891BFD21D542551B4C8AA70B749C147A1717B2FDE274BF72C755F6",
-  "sha256Test": "D625DDAC4FE6CE8C434B9A0775C4FE7C5006135D8330F58681307012765020EA"
+  "versionCode": 303,
+  "versionName": "1.0.303",
+  "publishedAt": "2026-11-29T02:20:39.958Z",
+  "notes": "Animes: 2.009 titulos do animesonlinecc com 39.684 episodios (Dublado 125 / Legendado 1.876) + VOD 38.126 filmes e series",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=303",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=303",
+  "sha256": "E36150F0E28084320E3149E0DBD2972CD193534AFD3A449F7E437E49C222B4B0",
+  "sha256Test": "D723029A6F9ACE18E2561176E4DC541050A5FC31B4D89318FCCC3840A56FD964"
 }
