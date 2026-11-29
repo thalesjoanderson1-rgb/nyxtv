@@ -1,10 +1,10 @@
 {
-  "versionCode": 306,
-  "versionName": "1.0.306",
-  "publishedAt": "2026-11-29T03:03:45.278Z",
-  "notes": "Dublado: +278 animes do animesdigital com 4.206 episodios (fonte extra aocc), total de animes agora 2.287",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=306",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=306",
-  "sha256": "85DD1BD296DE3BD1607A33E6E4A445266BB283E40D8385E5FC301415350E3DC6",
-  "sha256Test": "E9C3BBBA85D529CB990AB231AA24B6711971371F8D1292862005F65FB1C1671B"
+  "versionCode": 307,
+  "versionName": "1.0.307",
+  "publishedAt": "2026-11-29T03:15:40.312Z",
+  "notes": "Dublado completo: 365 animes do animesdigital com 5.753 episodios",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=307",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=307",
+  "sha256": "5A0AECE8BF3C9931F0B7EBD323221A58EFC11F20AC031449C50B4F4378F40DB1",
+  "sha256Test": "D84135D45D5427810F45E9B58A0363463B738D4E86B412607B2DCC554830850A"
 }
