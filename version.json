@@ -1,10 +1,10 @@
 {
-  "versionCode": 310,
-  "versionName": "1.0.310",
-  "publishedAt": "2026-11-29T03:45:15.127Z",
-  "notes": "Navegacao D-pad: barra superior independente (seta direita troca categoria sem pular pro conteudo; seta baixo entra; seta cima volta pro item da categoria)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=310",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=310",
-  "sha256": "0A88B9C847862A0F20ED6610117EF481442F5963D16FB66A9F08106BB189ADBA",
-  "sha256Test": "B5B66985CBD512181F6F59FA49A0AA73ADADD2F28D830CED5C95DC7A67FCEFCD"
+  "versionCode": 311,
+  "versionName": "1.0.311",
+  "publishedAt": "2026-11-29T03:59:14.026Z",
+  "notes": "Barra superior: moldura verde com a mesma forma em Inicio, Filmes, Series, Animes e botoes",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=311",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=311",
+  "sha256": "D9D0FCD3BD5B45F15D7EC21F72F08AC41A9E4E65942B12B3885739222E05815B",
+  "sha256Test": "7E3CE236E0045FC0EF1E00F520DA83BF82D979260520A520D220066379347585"
 }
