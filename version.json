@@ -1,10 +1,10 @@
 {
-  "versionCode": 316,
-  "versionName": "1.0.316",
-  "publishedAt": "2026-11-29T06:04:07.448Z",
-  "notes": "Catalogo carrega junto com o app (segundo plano): Filmes/Series/Animes abrem sem engasgo",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=316",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=316",
-  "sha256": "BADDB24E2C24AFEC2A88F6B133E4CC51BF65EE662D8F1CF8A28FC83B75702FBA",
-  "sha256Test": "21DFD6B4206F0CF6FB4818068965B95BE06149BBAAAE23586BDF06ADD190311D"
+  "versionCode": 317,
+  "versionName": "1.0.317",
+  "publishedAt": "2026-11-29T06:21:39.008Z",
+  "notes": "Tomate de volta: 1016 animes (28.357 episodios) como fonte extra nos titulos que ja existem + 921 animes novos; sem fonte viva fecha o canal",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=317",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=317",
+  "sha256": "26D570AA214DD5129DBF9BA5F69DE37F590063CD0D81E839688DB13FC05BE52E",
+  "sha256Test": "35384D7F2CE31D7E13D5BDFAF5C1CF7B83FAF0285A2E292B8B8BC6CEF51CFC6E"
 }
