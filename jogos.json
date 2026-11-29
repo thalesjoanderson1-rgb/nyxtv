@@ -1,20 +1,115 @@
 {
-  "atualizado": "2026-11-27T21:23:56.000Z",
+  "atualizado": "2026-11-29T18:22:34.015Z",
   "jogos": [
     {
-      "nome": "Bundesliga · Werder Bremen x Borussia Mönchengladbach",
+      "liga": "Premier League",
+      "casa": "Arsenal",
+      "fora": "Manchester City",
+      "inicio": "2026-11-29T13:30:00-03:00",
+      "canais": [
+        {
+          "nome": "VIVO 5",
+          "url": "https://live.lixe.net/hls/g4/VIVO%205%20TV/index.m3u8"
+        }
+      ]
+    },
+    {
       "liga": "Bundesliga",
-      "url": "https://live.lixe.net/hls/g8/Canal%203%20TV/index.m3u8"
+      "casa": "1899 Hoffenheim",
+      "fora": "FC Augsburg",
+      "inicio": "2026-11-29T13:30:00-03:00",
+      "canais": [
+        {
+          "nome": "Canal GOAT",
+          "url": "https://live.lixe.net/hls/g4/Canal%20GOAT%20TV/index.m3u8"
+        }
+      ]
     },
     {
-      "nome": "Serie A · Venezia x Bologna",
       "liga": "Serie A",
-      "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
+      "casa": "AS Roma",
+      "fora": "Monza",
+      "inicio": "2026-11-29T13:30:00-03:00",
+      "canais": [
+        {
+          "nome": "Sport TV 3",
+          "url": "https://live.lixe.net/hls/g6/Sport%20TV%203%20TV/index.m3u8"
+        }
+      ]
     },
     {
-      "nome": "Ligue 1 · Stade Brestois 29 x Paris FC",
+      "liga": "Primeira Liga",
+      "casa": "GIL Vicente",
+      "fora": "Estoril",
+      "inicio": "2026-11-29T14:00:00-03:00",
+      "canais": [
+        {
+          "nome": "Sport TV 2",
+          "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
+        },
+        {
+          "nome": "Sport TV 2",
+          "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
+        }
+      ]
+    },
+    {
+      "liga": "Primeira Liga",
+      "casa": "GIL Vicente",
+      "fora": "Estoril",
+      "inicio": "2026-11-29T15:00:00-03:00",
+      "canais": [
+        {
+          "nome": "Sport TV 2",
+          "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
+        },
+        {
+          "nome": "Sport TV 2",
+          "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
+        }
+      ]
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Coritiba",
+      "fora": "Flamengo",
+      "inicio": "2026-11-29T15:30:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Vitoria",
+      "fora": "Santos",
+      "inicio": "2026-11-29T16:00:00-03:00",
+      "canais": []
+    },
+    {
       "liga": "Ligue 1",
-      "url": "https://live.lixe.net/hls/g5/VIVO%209%20TV/index.m3u8"
+      "casa": "Lyon",
+      "fora": "Monaco",
+      "inicio": "2026-11-29T16:00:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Como",
+      "fora": "Juventus",
+      "inicio": "2026-11-29T16:45:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Primeira Liga",
+      "casa": "FC Porto",
+      "fora": "Sporting CP",
+      "inicio": "2026-11-29T16:45:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Internacional",
+      "fora": "RB Bragantino",
+      "inicio": "2026-11-29T17:30:00-03:00",
+      "canais": []
     }
   ]
 }
