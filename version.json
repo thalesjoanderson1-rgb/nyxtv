@@ -1,10 +1,10 @@
 {
-  "versionCode": 315,
-  "versionName": "1.0.315",
-  "publishedAt": "2026-11-29T05:41:11.118Z",
-  "notes": "Etiqueta da fonte mostra a qualidade: FONTE 2/8 . 1080p (atualiza ao trocar de fonte)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=315",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=315",
-  "sha256": "A1A8CC52F0F3EDE789F1F50002723DC8CFFB2E9BC43C130674B35E9918C28743",
-  "sha256Test": "F48C1AB3CE620FFE8765B2D1177C30E5C246BE60F08914F11848032CB9F6E59C"
+  "versionCode": 316,
+  "versionName": "1.0.316",
+  "publishedAt": "2026-11-29T06:04:07.448Z",
+  "notes": "Catalogo carrega junto com o app (segundo plano): Filmes/Series/Animes abrem sem engasgo",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=316",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=316",
+  "sha256": "BADDB24E2C24AFEC2A88F6B133E4CC51BF65EE662D8F1CF8A28FC83B75702FBA",
+  "sha256Test": "21DFD6B4206F0CF6FB4818068965B95BE06149BBAAAE23586BDF06ADD190311D"
 }
