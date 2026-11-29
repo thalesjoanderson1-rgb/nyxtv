@@ -1,10 +1,10 @@
 {
-  "versionCode": 311,
-  "versionName": "1.0.311",
-  "publishedAt": "2026-11-29T03:59:14.026Z",
-  "notes": "Barra superior: moldura verde com a mesma forma em Inicio, Filmes, Series, Animes e botoes",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=311",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=311",
-  "sha256": "D9D0FCD3BD5B45F15D7EC21F72F08AC41A9E4E65942B12B3885739222E05815B",
-  "sha256Test": "7E3CE236E0045FC0EF1E00F520DA83BF82D979260520A520D220066379347585"
+  "versionCode": 314,
+  "versionName": "1.0.314",
+  "publishedAt": "2026-11-29T05:30:30.386Z",
+  "notes": "Troca de fonte na reproducao: selo no canto (sem tela cheia) + loop 8/8 volta pra 1/8 + nota por fonte (60s/240s +1, troca -1) ordenando a fila; sem fonte viva fecha o canal",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=314",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=314",
+  "sha256": "D4A6BDC263A6BDA64F3A8E1DF99878EEDA83C2DC238A5D2F6344DA89CC1D156A",
+  "sha256Test": "A206B42E5D6A9C045C16CD0FCBE4F72BB52EC5C734E4A34D174F12872757838C"
 }
