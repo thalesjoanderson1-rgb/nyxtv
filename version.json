@@ -1,10 +1,10 @@
 {
-  "versionCode": 320,
-  "versionName": "1.0.320",
-  "publishedAt": "2026-11-29T21:12:34.058Z",
-  "notes": "Player ao vivo: seta esquerda abre a barra MINI JANELA (chave liga, lista de canais, miniaturas sem som) e a aba Jogos entrou no app",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=320",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=320",
-  "sha256": "5C25D2CB35699C09A9FB4340501B9F0593BB109FDA535A7D0C62B56839A06109",
-  "sha256Test": "4DE293BD07426289EF34DD65CA93F3B87A38B897BAC0E849395E8BDEB256EA54"
+  "versionCode": 321,
+  "versionName": "1.0.321",
+  "publishedAt": "2026-11-29T21:17:51.007Z",
+  "notes": "Mini janela: so some quando voce desliga a chave (se todas as fontes falharem fica o aviso sem sinal)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=321",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=321",
+  "sha256": "2FC977AEB46548696E46BD148A56551BCF7254A5BFA972620CE48B0E9973EE61",
+  "sha256Test": "8815852072D053BDD8369F2931C4B0DD76725C5B8777F697B8EE8082827442DC"
 }
