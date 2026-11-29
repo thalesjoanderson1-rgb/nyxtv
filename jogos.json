@@ -1,58 +1,6 @@
 {
-  "atualizado": "2026-11-29T18:22:34.015Z",
+  "atualizado": "2026-11-29T19:11:41.801Z",
   "jogos": [
-    {
-      "liga": "Premier League",
-      "casa": "Arsenal",
-      "fora": "Manchester City",
-      "inicio": "2026-11-29T13:30:00-03:00",
-      "canais": [
-        {
-          "nome": "VIVO 5",
-          "url": "https://live.lixe.net/hls/g4/VIVO%205%20TV/index.m3u8"
-        }
-      ]
-    },
-    {
-      "liga": "Bundesliga",
-      "casa": "1899 Hoffenheim",
-      "fora": "FC Augsburg",
-      "inicio": "2026-11-29T13:30:00-03:00",
-      "canais": [
-        {
-          "nome": "Canal GOAT",
-          "url": "https://live.lixe.net/hls/g4/Canal%20GOAT%20TV/index.m3u8"
-        }
-      ]
-    },
-    {
-      "liga": "Serie A",
-      "casa": "AS Roma",
-      "fora": "Monza",
-      "inicio": "2026-11-29T13:30:00-03:00",
-      "canais": [
-        {
-          "nome": "Sport TV 3",
-          "url": "https://live.lixe.net/hls/g6/Sport%20TV%203%20TV/index.m3u8"
-        }
-      ]
-    },
-    {
-      "liga": "Primeira Liga",
-      "casa": "GIL Vicente",
-      "fora": "Estoril",
-      "inicio": "2026-11-29T14:00:00-03:00",
-      "canais": [
-        {
-          "nome": "Sport TV 2",
-          "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
-        },
-        {
-          "nome": "Sport TV 2",
-          "url": "https://live.lixe.net/hls/g6/Sport%20TV%202%20TV/index.m3u8"
-        }
-      ]
-    },
     {
       "liga": "Primeira Liga",
       "casa": "GIL Vicente",
@@ -109,6 +57,27 @@
       "casa": "Internacional",
       "fora": "RB Bragantino",
       "inicio": "2026-11-29T17:30:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Corinthians",
+      "fora": "Gremio",
+      "inicio": "2026-11-29T18:30:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Mirassol",
+      "fora": "Atletico Paranaense",
+      "inicio": "2026-11-29T18:30:00-03:00",
+      "canais": []
+    },
+    {
+      "liga": "Serie A",
+      "casa": "Atletico-MG",
+      "fora": "Vasco DA Gama",
+      "inicio": "2026-11-29T18:30:00-03:00",
       "canais": []
     }
   ]
