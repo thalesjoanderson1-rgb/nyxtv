@@ -1,12 +1,12 @@
 {
-  "versionCode": 338,
-  "versionName": "1.0.338",
-  "versionCodeTest": 338,
-  "versionNameTest": "1.0.338-test",
-  "publishedAt": "2026-11-30T22:01:31.177Z",
-  "notes": "Previa: toca direto na fonte (o proxy estava quebrando o HLS) e so usa o proxy se o direto falhar; diagnostico na tela do escudo e do stream",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=338",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=338",
-  "sha256": "0E43A4A3684C9CC188672ED1B3FB483C572A24807B8810F435492B692C3903DF",
-  "sha256Test": "D9EC14225F72D59B12DFDD5FFFF11A4BD224A72DB8ACFB5276792E9CD20179C5"
+  "versionCode": 339,
+  "versionName": "1.0.339",
+  "versionCodeTest": 339,
+  "versionNameTest": "1.0.339-test",
+  "publishedAt": "2026-11-30T22:18:07.487Z",
+  "notes": "Escudos e previa: DNS com plano B (Cloudflare via HTTPS) quando o provedor bloqueia o dominio, e previa tocando direto com OkHttp",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=339",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=339",
+  "sha256": "5538DF1D564B9D3E7EBBA70F74EDA25886445CE0C7B0EEEA4005D112182450EA",
+  "sha256Test": "92E5DB3648366D9801D66D2FA0E7A440E97A8B96F4EBFB9C50BD147F4CF47912"
 }
