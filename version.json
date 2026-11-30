@@ -1,12 +1,12 @@
 {
   "versionCode": 327,
   "versionName": "1.0.327",
-  "versionCodeTest": 328,
-  "versionNameTest": "1.0.328-test",
-  "publishedAt": "2026-11-30T17:36:12.854Z",
-  "notes": "Jogos agora vêm do servidor do Every Cine: jogo, canal, escudo e horário certos, automático, sem precisar do app deles aberto",
+  "versionCodeTest": 329,
+  "versionNameTest": "1.0.329-test",
+  "publishedAt": "2026-11-30T17:58:37.708Z",
+  "notes": "Filmes, séries e animes agora vêm do servidor do Every Cine (catálogo, sinopse, episódios e vídeo), junto com o catálogo de sempre; jogos também continuam vindo de lá",
   "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=327",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=328",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=329",
   "sha256": "B06037BE1F3DA6BF1897AFA08B22C4F364F20F018F89B13EF5F8F948298A30C5",
-  "sha256Test": "5C0E7829E8D7B21D458804C1A92B5E03D924D5B3461BA8E6DC0C2CC6D82290E7"
+  "sha256Test": "782A376696C422482D0079CCC763DBC9F0FEABDFB5856314A9CC6D436897053C"
 }
