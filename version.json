@@ -1,10 +1,12 @@
 {
   "versionCode": 322,
   "versionName": "1.0.322",
-  "publishedAt": "2026-11-29T21:36:57.891Z",
-  "notes": "Mini janela um pouco maior (212px) · X SPORTS com a fonte certa (removida a do NSport)",
+  "versionCodeTest": 324,
+  "versionNameTest": "1.0.324-test",
+  "publishedAt": "2026-11-30T01:12:28.283Z",
+  "notes": "Teste: mini janela maior (296x166) com imagem, player principal em SurfaceView (sem engasgo no volume), aba Jogos nativa",
   "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=322",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=322",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=324",
   "sha256": "CFFD4D61EFFE7FF2B78D7C8721772BA36B7788B066FE76A2773195B33345D052",
-  "sha256Test": "6787AF46736158791E914DC42CEA0DAB5BA6E8D2D4456E9ED1507CCD9671D222"
+  "sha256Test": "33E766FD1CD2912BA68E71C367403B7C6798DE95BF4628A1DD00619390EA8F25"
 }
