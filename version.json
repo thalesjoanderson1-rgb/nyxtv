@@ -1,12 +1,12 @@
 {
-  "versionCode": 335,
-  "versionName": "1.0.335",
-  "versionCodeTest": 335,
-  "versionNameTest": "1.0.335-test",
-  "publishedAt": "2026-11-30T21:02:46.892Z",
-  "notes": "Corrige a previa do destaque: usa porta livre quando venda e teste estao abertos, toca direto se o proxy falhar e espera ate 20s pelo primeiro quadro",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=335",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=335",
-  "sha256": "1B9EFCA1DF2430455ED52EB34D4A3E1943B99EC80E86D1E11A93160C08838379",
-  "sha256Test": "699F689AAF72DD5712A370A92304D6A16B2B42A2450AF4979B0A270680CC644E"
+  "versionCode": 336,
+  "versionName": "1.0.336",
+  "versionCodeTest": 336,
+  "versionNameTest": "1.0.336-test",
+  "publishedAt": "2026-11-30T21:42:36.354Z",
+  "notes": "Build de diagnostico: mostra na tela o resultado do host dos escudos e do stream (HTTP/DNS/erro) e o ultimo erro da previa",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=336",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=336",
+  "sha256": "233D195C0AB95032B181A5F530F9482084698C35AB560F06726069C709DEC0FA",
+  "sha256Test": "B23A786C28827075FDD17CEEF8BF61F568717920B99C875E48389745ACDB62B7"
 }
