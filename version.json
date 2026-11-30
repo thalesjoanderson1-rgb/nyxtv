@@ -1,12 +1,12 @@
 {
-  "versionCode": 341,
-  "versionName": "1.0.341",
-  "versionCodeTest": 341,
-  "versionNameTest": "1.0.341-test",
-  "publishedAt": "2026-11-30T22:36:40.112Z",
-  "notes": "Previa restaurada ao comportamento da 1.0.326 (proxy e 12s), diagnostico removido",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=341",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=341",
-  "sha256": "6BE700D9148F1AEEB7D0DA5ECD908AFB7636EC1DB5C0703D8C8E41ED94E5FDC1",
-  "sha256Test": "77DE5CF6756B60AC1EF0AB7DC7A9CF368A49698C8A680D1EB0858CC61FC71DEC"
+  "versionCode": 342,
+  "versionName": "1.0.342",
+  "versionCodeTest": 342,
+  "versionNameTest": "1.0.342-test",
+  "publishedAt": "2026-11-30T23:28:42.550Z",
+  "notes": "Modo de desempenho agora fica salvo no aparelho e e aplicado na abertura (antes so valia depois de abrir Configuracoes)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=342",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=342",
+  "sha256": "8910BDD2CE92462A99C8C0FBC807DE2269B14364BF1A6B9F41282A4DEC589579",
+  "sha256Test": "25852580A148932F333AFC341A1FD4785AD2B7A7C215BA8DE9E8EE8AD270DC37"
 }
