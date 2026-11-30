@@ -1,12 +1,12 @@
 {
-  "versionCode": 326,
-  "versionName": "1.0.326",
-  "versionCodeTest": 326,
-  "versionNameTest": "1.0.326-test",
-  "publishedAt": "2026-11-30T02:17:18.746Z",
-  "notes": "Mini janela: chave OFF usa a lista para trocar o canal da tela cheia, chave ON escolhe o canal da mini",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=326",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=326",
-  "sha256": "857C0C4AF14D35128650BA67F0D9815B60D9773FE0F3F80990179506065ABCB3",
-  "sha256Test": "B8CC4F486B31B01C77A9EF63D1143D9321D737DD25C323DA10A90BD307A8BB76"
+  "versionCode": 327,
+  "versionName": "1.0.327",
+  "versionCodeTest": 327,
+  "versionNameTest": "1.0.327-test",
+  "publishedAt": "2026-11-30T03:16:17.074Z",
+  "notes": "Mini janela maior (380x214) com imagem · chave OFF troca o canal da tela cheia, ON escolhe a mini",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=327",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=327",
+  "sha256": "B06037BE1F3DA6BF1897AFA08B22C4F364F20F018F89B13EF5F8F948298A30C5",
+  "sha256Test": "1D5FF747C8F308F7A7CE7CD6D151F5E4900DC8426760C95E7E9C77F6FC845A6F"
 }
