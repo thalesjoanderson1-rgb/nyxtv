@@ -1,12 +1,12 @@
 {
-  "versionCode": 325,
-  "versionName": "1.0.325",
-  "versionCodeTest": 325,
-  "versionNameTest": "1.0.325-test",
-  "publishedAt": "2026-11-30T01:36:56.017Z",
-  "notes": "Foco unico na navegacao (sem fantasmas) · mini janela 296x166 com imagem · player principal em SurfaceView (sem engasgo no volume) · aba e fileira Jogos com escudos",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=325",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=325",
-  "sha256": "2205D376E7F949200391220C7FE515F7A6D618A27E121A6F72EBD18C3D274CC5",
-  "sha256Test": "40129F2A3BCFADC842DBC01D5D1D986641196E29AC1A7534AF28DACD6AEEADC6"
+  "versionCode": 326,
+  "versionName": "1.0.326",
+  "versionCodeTest": 326,
+  "versionNameTest": "1.0.326-test",
+  "publishedAt": "2026-11-30T02:17:18.746Z",
+  "notes": "Mini janela: chave OFF usa a lista para trocar o canal da tela cheia, chave ON escolhe o canal da mini",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=326",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=326",
+  "sha256": "857C0C4AF14D35128650BA67F0D9815B60D9773FE0F3F80990179506065ABCB3",
+  "sha256Test": "B8CC4F486B31B01C77A9EF63D1143D9321D737DD25C323DA10A90BD307A8BB76"
 }
