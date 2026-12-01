@@ -1,12 +1,12 @@
 {
-  "versionCode": 348,
-  "versionName": "1.0.348",
-  "versionCodeTest": 348,
-  "versionNameTest": "1.0.348-test",
-  "publishedAt": "2026-12-01T04:53:27.110Z",
-  "notes": "Abertura muito mais rapida: leitura e fusao dos canais fora da main thread, home em uma unica montagem, tarefas secundarias adiadas (VOD/WebView/previa) e base de 35MB ignorada",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=348",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=348",
-  "sha256": "5004D2A1797D1D87C210DF76C933A5F9627014123D8CCDAC3C929EC94DEF53B3",
-  "sha256Test": "11A7455D2F3C33D1403DC61BF650B5B9706D471C849E6492F235EAC544AF7D74"
+  "versionCode": 349,
+  "versionName": "1.0.349",
+  "versionCodeTest": 349,
+  "versionNameTest": "1.0.349-test",
+  "publishedAt": "2026-12-01T05:17:52.896Z",
+  "notes": "Previa do destaque troca de fonte quando a atual trava (igual ao player em tela cheia); degradê so quando todas falham",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=349",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=349",
+  "sha256": "AB796BF01752067AD8F638B5559B039F63D6863ACA36BFC313A5D7B102AAFF2D",
+  "sha256Test": "61F1BFC9632B1B12E8894D8FE47985078BB48B540361D2104E14066A9B96DFE7"
 }
