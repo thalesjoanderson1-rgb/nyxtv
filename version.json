@@ -1,12 +1,12 @@
 {
-  "versionCode": 347,
-  "versionName": "1.0.347",
-  "versionCodeTest": 347,
-  "versionNameTest": "1.0.347-test",
-  "publishedAt": "2026-12-01T01:59:01.754Z",
-  "notes": "Aba Jogos completa: mostra todos os jogos do bundle (sem canal = informativo), canal por channelId, atualizar lista busca no Every Cine e T-5 atualiza a cada 30s ate o canal aparecer",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=347",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=347",
-  "sha256": "85CDE444B462AF1899EC9A8473FD39B3AA951EBA4B0354B31C0743D639A6DAFC",
-  "sha256Test": "F436DC44DAF397FA83E8711A3DE8E0CB4B383F1914BD0AAE3304C0AF966B52A3"
+  "versionCode": 348,
+  "versionName": "1.0.348",
+  "versionCodeTest": 348,
+  "versionNameTest": "1.0.348-test",
+  "publishedAt": "2026-12-01T04:53:27.110Z",
+  "notes": "Abertura muito mais rapida: leitura e fusao dos canais fora da main thread, home em uma unica montagem, tarefas secundarias adiadas (VOD/WebView/previa) e base de 35MB ignorada",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=348",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=348",
+  "sha256": "5004D2A1797D1D87C210DF76C933A5F9627014123D8CCDAC3C929EC94DEF53B3",
+  "sha256Test": "11A7455D2F3C33D1403DC61BF650B5B9706D471C849E6492F235EAC544AF7D74"
 }
