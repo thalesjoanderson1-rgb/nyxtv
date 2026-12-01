@@ -1,12 +1,12 @@
 {
-  "versionCode": 358,
-  "versionName": "1.0.358",
-  "versionCodeTest": 358,
-  "versionNameTest": "1.0.358-test",
-  "publishedAt": "2026-12-01T15:47:05.734Z",
-  "notes": "Mini-player unificado com o reprodutor da tela cheia (mesma configuracao, audio desligado, teto 1080p com fallback e saude por fonte); tela cheia inalterada",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=358",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=358",
-  "sha256": "098BADBEA9C1E6806638F91B8C2BC0B112A40B2A76A0A324DF0AC6B5B611AC54",
-  "sha256Test": "B6C9F534DBCCA6C6141925459232200564E1384664C33FC8515061FD3F65EBB8"
+  "versionCode": 359,
+  "versionName": "1.0.359",
+  "versionCodeTest": 359,
+  "versionNameTest": "1.0.359-test",
+  "publishedAt": "2026-12-01T16:19:27.745Z",
+  "notes": "Volta o mini-player ao estado da 1.0.354 (desfaz a unificacao nao validada); tela cheia segue intacta",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=359",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=359",
+  "sha256": "853E0A75B08760B2657A2404B8D3FA53C3F4A2E4467A18C7FE7652DDF7E60B60",
+  "sha256Test": "9FF6C83D0E370ADDC5BA93DAB28B46DE45BDEB81153E26153C128D99D97D51BB"
 }
