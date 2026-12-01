@@ -1,12 +1,12 @@
 {
-  "versionCode": 344,
-  "versionName": "1.0.344",
-  "versionCodeTest": 344,
-  "versionNameTest": "1.0.344-test",
-  "publishedAt": "2026-12-01T00:42:04.370Z",
-  "notes": "Abertura: a fusao dos canais do Every Cine saiu de dentro do carregamento (era um segundo desenho completo da home antes do splash sair)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=344",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=344",
-  "sha256": "C06C7F3D2571484E3E0E760C3232CA9CFA8BEE931A85CFA5A83C0F92927F0006",
-  "sha256Test": "E1D82DA664C62BCCB2817B62F05ABCC92E5B4CAC0B666FBFB3152C8C95E0D8C9"
+  "versionCode": 345,
+  "versionName": "1.0.345",
+  "versionCodeTest": 345,
+  "versionNameTest": "1.0.345-test",
+  "publishedAt": "2026-12-01T00:54:01.023Z",
+  "notes": "Volta o splash ao comportamento anterior: a fusao dos canais volta a acontecer dentro do carregamento",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=345",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=345",
+  "sha256": "8772E97C8EA07EE1E411DC81065DDC895A0DCAEF1A4505E4422E3B2A0F8BC22B",
+  "sha256Test": "172ADB88D4EB1AA12EF1E31DA832F02F190957116BD96B548263F4E91B738050"
 }
