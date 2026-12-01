@@ -1,12 +1,12 @@
 {
-  "versionCode": 350,
-  "versionName": "1.0.350",
-  "versionCodeTest": 350,
-  "versionNameTest": "1.0.350-test",
-  "publishedAt": "2026-12-01T05:29:57.108Z",
-  "notes": "Previa: cada fonte tem analise propria (viva/morta, 10 min). Ordena vivas primeiro e aprende com o sucesso/falha de cada uma",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=350",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=350",
-  "sha256": "F6EA7547FE568B09AC4AA62D1234A7FA20BC90DBEBD098B53036D220500AEA3C",
-  "sha256Test": "F196AA544E0A3D1A34E83830E324A8771FACA2CA809A3EA1DF3181E22CBA8AAE"
+  "versionCode": 351,
+  "versionName": "1.0.351",
+  "versionCodeTest": 351,
+  "versionNameTest": "1.0.351-test",
+  "publishedAt": "2026-12-01T13:09:22.061Z",
+  "notes": "Escudos: DNS com plano B (Cloudflare por HTTPS) quando o provedor nao resolve o dominio das logos; mesma protecao nas fontes da previa",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=351",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=351",
+  "sha256": "6C79C25B546EEF553C79B9FDF522BBD2CD210EC1567C3DDE46FF7D4129310D8D",
+  "sha256Test": "B9C7682C13ADD13B56B355FF9197A872FDD1A3B62E75875E93A8470AD4401750"
 }
