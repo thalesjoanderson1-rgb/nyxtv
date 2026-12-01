@@ -1,12 +1,12 @@
 {
-  "versionCode": 345,
-  "versionName": "1.0.345",
-  "versionCodeTest": 345,
-  "versionNameTest": "1.0.345-test",
-  "publishedAt": "2026-12-01T00:54:01.023Z",
-  "notes": "Volta o splash ao comportamento anterior: a fusao dos canais volta a acontecer dentro do carregamento",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=345",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=345",
-  "sha256": "8772E97C8EA07EE1E411DC81065DDC895A0DCAEF1A4505E4422E3B2A0F8BC22B",
-  "sha256Test": "172ADB88D4EB1AA12EF1E31DA832F02F190957116BD96B548263F4E91B738050"
+  "versionCode": 346,
+  "versionName": "1.0.346",
+  "versionCodeTest": 346,
+  "versionNameTest": "1.0.346-test",
+  "publishedAt": "2026-12-01T01:13:57.804Z",
+  "notes": "Volta ao comportamento da 1.0.332 (previas e carregamento); escudos e modo salvo desfeitos como combinado",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=346",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=346",
+  "sha256": "88DC92B309DD44800023869AEFF7279FC8A319817A32BFE71AEF6E7C6B2087E7",
+  "sha256Test": "548D223B27D31037CB48D250980320E02991172E3D2AC663EF527FD4AE76581C"
 }
