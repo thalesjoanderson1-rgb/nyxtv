@@ -1,12 +1,12 @@
 {
-  "versionCode": 351,
-  "versionName": "1.0.351",
-  "versionCodeTest": 351,
-  "versionNameTest": "1.0.351-test",
-  "publishedAt": "2026-12-01T13:09:22.061Z",
-  "notes": "Escudos: DNS com plano B (Cloudflare por HTTPS) quando o provedor nao resolve o dominio das logos; mesma protecao nas fontes da previa",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=351",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=351",
-  "sha256": "6C79C25B546EEF553C79B9FDF522BBD2CD210EC1567C3DDE46FF7D4129310D8D",
-  "sha256Test": "B9C7682C13ADD13B56B355FF9197A872FDD1A3B62E75875E93A8470AD4401750"
+  "versionCode": 352,
+  "versionName": "1.0.352",
+  "versionCodeTest": 352,
+  "versionNameTest": "1.0.352-test",
+  "publishedAt": "2026-12-01T13:25:53.750Z",
+  "notes": "Escudos dos times: cadeia de 4 caminhos para a mesma imagem (direto, DoH e dois espelhos publicos) para quando o provedor bloqueia o host",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=352",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=352",
+  "sha256": "10C1C4B66E1B18B6C47991BCE52BC10F90C4132E25C27CF37B35C0EB0E69C6AF",
+  "sha256Test": "D1682A298FB69000D82E71EB8FA52CA4598131D72B040EAB4495837C4876819A"
 }
