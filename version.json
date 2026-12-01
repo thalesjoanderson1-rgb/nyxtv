@@ -1,12 +1,12 @@
 {
-  "versionCode": 343,
-  "versionName": "1.0.343",
-  "versionCodeTest": 343,
-  "versionNameTest": "1.0.343-test",
-  "publishedAt": "2026-12-01T00:19:17.034Z",
-  "notes": "Abertura mais rapida: o catalogo local publica primeiro e o conteudo do Every Cine entra em segundo plano; canais deles com 2 threads",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=343",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=343",
-  "sha256": "8D83DA2E6A47B9B2E8F854BD3719B21B63B127B8DFD9B089C37C7EA5458DB770",
-  "sha256Test": "9E1329D3FD3EEF0EA0F8AFEB55BD90FE51BC177A6C326709BF0E238A35F29DD4"
+  "versionCode": 344,
+  "versionName": "1.0.344",
+  "versionCodeTest": 344,
+  "versionNameTest": "1.0.344-test",
+  "publishedAt": "2026-12-01T00:42:04.370Z",
+  "notes": "Abertura: a fusao dos canais do Every Cine saiu de dentro do carregamento (era um segundo desenho completo da home antes do splash sair)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=344",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=344",
+  "sha256": "C06C7F3D2571484E3E0E760C3232CA9CFA8BEE931A85CFA5A83C0F92927F0006",
+  "sha256Test": "E1D82DA664C62BCCB2817B62F05ABCC92E5B4CAC0B666FBFB3152C8C95E0D8C9"
 }
