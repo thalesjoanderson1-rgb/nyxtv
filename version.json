@@ -1,12 +1,12 @@
 {
-  "versionCode": 354,
-  "versionName": "1.0.354",
-  "versionCodeTest": 354,
-  "versionNameTest": "1.0.354-test",
-  "publishedAt": "2026-12-01T13:53:25.311Z",
-  "notes": "Mini janela: limite de video subiu para 1080p (720p deixava preta em canal so HD) e a troca de fonte para apos passar por todas",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=354",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=354",
-  "sha256": "D78AB5C249C06CE974000F6574E6F565B27A552A277D56FBE74ABADC72843C03",
-  "sha256Test": "A11640B3F1CBE10FA9CBB4A6AFA1175F7BF4B2601EE839494AB7770E000FF1B5"
+  "versionCode": 358,
+  "versionName": "1.0.358",
+  "versionCodeTest": 358,
+  "versionNameTest": "1.0.358-test",
+  "publishedAt": "2026-12-01T15:47:05.734Z",
+  "notes": "Mini-player unificado com o reprodutor da tela cheia (mesma configuracao, audio desligado, teto 1080p com fallback e saude por fonte); tela cheia inalterada",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=358",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=358",
+  "sha256": "098BADBEA9C1E6806638F91B8C2BC0B112A40B2A76A0A324DF0AC6B5B611AC54",
+  "sha256Test": "B6C9F534DBCCA6C6141925459232200564E1384664C33FC8515061FD3F65EBB8"
 }
