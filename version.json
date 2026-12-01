@@ -1,12 +1,12 @@
 {
-  "versionCode": 352,
-  "versionName": "1.0.352",
-  "versionCodeTest": 352,
-  "versionNameTest": "1.0.352-test",
-  "publishedAt": "2026-12-01T13:25:53.750Z",
-  "notes": "Escudos dos times: cadeia de 4 caminhos para a mesma imagem (direto, DoH e dois espelhos publicos) para quando o provedor bloqueia o host",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=352",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=352",
-  "sha256": "10C1C4B66E1B18B6C47991BCE52BC10F90C4132E25C27CF37B35C0EB0E69C6AF",
-  "sha256Test": "D1682A298FB69000D82E71EB8FA52CA4598131D72B040EAB4495837C4876819A"
+  "versionCode": 354,
+  "versionName": "1.0.354",
+  "versionCodeTest": 354,
+  "versionNameTest": "1.0.354-test",
+  "publishedAt": "2026-12-01T13:53:25.311Z",
+  "notes": "Mini janela: limite de video subiu para 1080p (720p deixava preta em canal so HD) e a troca de fonte para apos passar por todas",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=354",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=354",
+  "sha256": "D78AB5C249C06CE974000F6574E6F565B27A552A277D56FBE74ABADC72843C03",
+  "sha256Test": "A11640B3F1CBE10FA9CBB4A6AFA1175F7BF4B2601EE839494AB7770E000FF1B5"
 }
