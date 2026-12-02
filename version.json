@@ -1,12 +1,12 @@
 {
-  "versionCode": 363,
-  "versionName": "1.0.363",
-  "versionCodeTest": 363,
-  "versionNameTest": "1.0.363-test",
-  "publishedAt": "2026-12-02T19:35:12.218Z",
-  "notes": "Mini janela: categoria Jogos (partidas do dia, com canal do jogo) e mini maior (400x234)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=363",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=363",
-  "sha256": "1305B570802ADFD6C1E41FE5CEEB5F4B8494951295BEAB2B45A9300D6972D97B",
-  "sha256Test": "4186BCC55F46B366C01F79CF72DE81FB3EB3E577FAD0DCB9525692F132F4C223"
+  "versionCode": 364,
+  "versionName": "1.0.364",
+  "versionCodeTest": 364,
+  "versionNameTest": "1.0.364-test",
+  "publishedAt": "2026-12-02T20:05:01.486Z",
+  "notes": "Mini janela 416x234 (16:9 exato) com zoom: sem as faixas pretas laterais",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=364",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=364",
+  "sha256": "025ECDE04BCC0221878934C1CF2ACFEB1F5AEB37B9E78254D2C2CFE4E5D926C0",
+  "sha256Test": "25444D8B46FF223B19680BD791FB6B4921A609AA4E370E609C4465B62A89DEAC"
 }
