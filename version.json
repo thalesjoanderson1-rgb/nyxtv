@@ -1,12 +1,12 @@
 {
-  "versionCode": 362,
-  "versionName": "1.0.362",
-  "versionCodeTest": 362,
-  "versionNameTest": "1.0.362-test",
-  "publishedAt": "2026-12-02T00:25:16.379Z",
-  "notes": "Relogio na etiqueta da fonte; botao Delay baixo no painel da mini (buffer curto ao vivo, selo discreto, desliga sozinho se engasgar); aba Jogos usa somente o canal que vem do servidor deles",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=362",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=362",
-  "sha256": "CCED4B7F68FA9090F3AF5AE4DD4DC847FBA36B84A9D7F98A7632FD245D271785",
-  "sha256Test": "5EC08BC8063057F11BA252DD51DBB9508309579B50F8BD9EABCC037E628E933F"
+  "versionCode": 363,
+  "versionName": "1.0.363",
+  "versionCodeTest": 363,
+  "versionNameTest": "1.0.363-test",
+  "publishedAt": "2026-12-02T19:35:12.218Z",
+  "notes": "Mini janela: categoria Jogos (partidas do dia, com canal do jogo) e mini maior (400x234)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=363",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=363",
+  "sha256": "1305B570802ADFD6C1E41FE5CEEB5F4B8494951295BEAB2B45A9300D6972D97B",
+  "sha256Test": "4186BCC55F46B366C01F79CF72DE81FB3EB3E577FAD0DCB9525692F132F4C223"
 }
