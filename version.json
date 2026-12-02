@@ -1,12 +1,12 @@
 {
-  "versionCode": 364,
-  "versionName": "1.0.364",
-  "versionCodeTest": 364,
-  "versionNameTest": "1.0.364-test",
-  "publishedAt": "2026-12-02T20:05:01.486Z",
-  "notes": "Mini janela 416x234 (16:9 exato) com zoom: sem as faixas pretas laterais",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=364",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=364",
-  "sha256": "025ECDE04BCC0221878934C1CF2ACFEB1F5AEB37B9E78254D2C2CFE4E5D926C0",
-  "sha256Test": "25444D8B46FF223B19680BD791FB6B4921A609AA4E370E609C4465B62A89DEAC"
+  "versionCode": 365,
+  "versionName": "1.0.365",
+  "versionCodeTest": 365,
+  "versionNameTest": "1.0.365-test",
+  "publishedAt": "2026-12-02T22:23:52.075Z",
+  "notes": "Tecla -> inverte tela cheia e mini (a mini continua na tela); mini 416x234 com zoom; categoria Jogos no painel da mini",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=365",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=365",
+  "sha256": "3468E84161567CA7EF78CAF87BA501EAE1757A71B9339C82EAFAFDF954EC80A5",
+  "sha256Test": "F0DDBA9A938D39525483853EBF80D8F91A1E6831B326EAD6F533985E6F46085C"
 }
