@@ -1,12 +1,12 @@
 {
-  "versionCode": 367,
-  "versionName": "1.0.367",
-  "versionCodeTest": 367,
-  "versionNameTest": "1.0.367-test",
-  "publishedAt": "2026-12-03T00:15:45.040Z",
-  "notes": "Troca de fonte na tela cheia nao desliga mais a mini janela",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=367",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=367",
-  "sha256": "F734D0FF5E6724113A210B1CE4A1258BB25821FB213C730287AA986E9F6CD49F",
-  "sha256Test": "CEB191ADEEB40394ECA2CDE10016749FE9FF71272565C2F38092DAC61987CD36"
+  "versionCode": 366,
+  "versionName": "1.0.366",
+  "versionCodeTest": 366,
+  "versionNameTest": "1.0.366-test",
+  "publishedAt": "2026-12-02T22:53:42.129Z",
+  "notes": "Corrige a navegacao do painel da mini quando o canal em tela esta na mesma categoria (pula o item esmaecido)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=366",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=366",
+  "sha256": "02D6AC7FD51B85CA32425BCDEAED5BEE47056A8AA8355FC10B51D17EA2B8BFB3",
+  "sha256Test": "D1FA26899087955BEDC38C5F7A8EF12DFD0B1A1C6682C83F1F97853B0094F800"
 }
