@@ -1,12 +1,12 @@
 {
-  "versionCode": 368,
-  "versionName": "1.0.368",
-  "versionCodeTest": 368,
-  "versionNameTest": "1.0.368-test",
-  "publishedAt": "2026-12-05T16:50:50.511Z",
-  "notes": "Multitransmissao 1+3 no painel da mini janela: Tela 1 grande + 3 telas, lista de canais por categoria, anel de foco do controle, OK abre a troca de canal da tela, som fixo na Tela 1, BACK volta pra Tela 1 em tela cheia",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=368",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=368",
-  "sha256": "621D5AED7B81C0485C787B53EAA179FC461D1D30BC17DE475DF89B3DD3099465",
-  "sha256Test": "386757AFF837D6F0B90D928EA9F3A7E8AA41C72CC2269E7BBB6C668B3AA0D11F"
+  "versionCode": 367,
+  "versionName": "1.0.367",
+  "versionCodeTest": 367,
+  "versionNameTest": "1.0.367-test",
+  "publishedAt": "2026-12-03T00:15:45.040Z",
+  "notes": "Troca de fonte na tela cheia nao desliga mais a mini janela",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=367",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=367",
+  "sha256": "F734D0FF5E6724113A210B1CE4A1258BB25821FB213C730287AA986E9F6CD49F",
+  "sha256Test": "CEB191ADEEB40394ECA2CDE10016749FE9FF71272565C2F38092DAC61987CD36"
 }
