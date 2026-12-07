@@ -1,12 +1,12 @@
 {
-  "versionCode": 369,
-  "versionName": "1.0.369",
-  "versionCodeTest": 369,
-  "versionNameTest": "1.0.369-test",
-  "publishedAt": "2026-12-05T20:33:34.050Z",
-  "notes": "Volta o painel da mini janela como era antes, sem a multitransmissao 1+3. Corrige a troca de fonte e as notas das fontes.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=369",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=369",
-  "sha256": "FD382A56546DFD2339DCE71BD42DC0108A1D55D5D0DAE6953ACC46A5037C562F",
-  "sha256Test": "3ACD5BA96D609AAC5D7A8F387AF02230039FDA35A61B5651C36BD4A9D39D85B0"
+  "versionCode": 370,
+  "versionName": "1.0.370",
+  "versionCodeTest": 370,
+  "versionNameTest": "1.0.370-test",
+  "publishedAt": "2026-12-07T21:03:14.689Z",
+  "notes": "Corrige player fantasma ao fechar canal durante a conexao e adiciona foco de audio (pausa com chamada/outro app e ao desconectar fone)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=370",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=370",
+  "sha256": "C276E4A5CE77C9B2CC59E41370B60AE6D9501890AEC0002684D2B65E39A87EFD",
+  "sha256Test": "C6A01F884310609C782DDAF16253F0BF9CD8750E05B0FA8603F2304174940B94"
 }
