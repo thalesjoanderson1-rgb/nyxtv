@@ -1,12 +1,12 @@
 {
-  "versionCode": 370,
-  "versionName": "1.0.370",
-  "versionCodeTest": 370,
-  "versionNameTest": "1.0.370-test",
-  "publishedAt": "2026-12-07T21:03:14.689Z",
-  "notes": "Corrige player fantasma ao fechar canal durante a conexao e adiciona foco de audio (pausa com chamada/outro app e ao desconectar fone)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=370",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=370",
-  "sha256": "C276E4A5CE77C9B2CC59E41370B60AE6D9501890AEC0002684D2B65E39A87EFD",
-  "sha256Test": "C6A01F884310609C782DDAF16253F0BF9CD8750E05B0FA8603F2304174940B94"
+  "versionCode": 371,
+  "versionName": "1.0.371",
+  "versionCodeTest": 371,
+  "versionNameTest": "1.0.371-test",
+  "publishedAt": "2026-12-07T21:18:50.590Z",
+  "notes": "Configuracoes abre mais rapido: sem reiniciar a varredura de canais ao abrir e sem desfoque de tela cheia no painel",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=371",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=371",
+  "sha256": "C16692A2A669F2B77D7AC669CA6C052C5CCD91AAF170224A0EC4D39A298262B7",
+  "sha256Test": "71698E9612077C8ECC114AD2BAED0F4A8B54ABE059764FF70F3E7631AF639AAB"
 }
