@@ -1,12 +1,12 @@
 {
-  "versionCode": 372,
-  "versionName": "1.0.372",
-  "versionCodeTest": 372,
-  "versionNameTest": "1.0.372-test",
-  "publishedAt": "2026-12-08T04:45:34.278Z",
-  "notes": "Catalogo atualizado com 47 canais do EveryCine (HBO MAX, Telecine/HBO UHD, Globo afiliadas, SBT HD+, CNN Brasil e outros); 407 fontes extras seguem entrando pela fusao automatica",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=372",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=372",
-  "sha256": "0923E55861D83561E205C218513277F203AFA251583AB972FDAD56066341EEA4",
-  "sha256Test": "7C42D21B084288C0B8E44D71A72835A60877214E4BBA09A47258DACE795317A8"
+  "versionCode": 373,
+  "versionName": "1.0.373",
+  "versionCodeTest": 373,
+  "versionNameTest": "1.0.373-test",
+  "publishedAt": "2026-12-08T05:21:08.662Z",
+  "notes": "VOD: series juntam ate 60 temporadas, cada episodio leva todas as midias disponiveis como fonte alternativa e o limite do catalogo EveryCine subiu para 4000",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=373",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=373",
+  "sha256": "352868867AC8CBABF8D759C986FBFA9E376E83CD74A86A217FCBE296B7CE0E7D",
+  "sha256Test": "D78EAC7A3E0AF8202589F8BF521706F92F0DDD434A1EC738AC4AF42F526BC95F"
 }
