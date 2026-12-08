@@ -1,12 +1,12 @@
 {
-  "versionCode": 371,
-  "versionName": "1.0.371",
-  "versionCodeTest": 371,
-  "versionNameTest": "1.0.371-test",
-  "publishedAt": "2026-12-07T21:18:50.590Z",
-  "notes": "Configuracoes abre mais rapido: sem reiniciar a varredura de canais ao abrir e sem desfoque de tela cheia no painel",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=371",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=371",
-  "sha256": "C16692A2A669F2B77D7AC669CA6C052C5CCD91AAF170224A0EC4D39A298262B7",
-  "sha256Test": "71698E9612077C8ECC114AD2BAED0F4A8B54ABE059764FF70F3E7631AF639AAB"
+  "versionCode": 372,
+  "versionName": "1.0.372",
+  "versionCodeTest": 372,
+  "versionNameTest": "1.0.372-test",
+  "publishedAt": "2026-12-08T04:45:34.278Z",
+  "notes": "Catalogo atualizado com 47 canais do EveryCine (HBO MAX, Telecine/HBO UHD, Globo afiliadas, SBT HD+, CNN Brasil e outros); 407 fontes extras seguem entrando pela fusao automatica",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=372",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=372",
+  "sha256": "0923E55861D83561E205C218513277F203AFA251583AB972FDAD56066341EEA4",
+  "sha256Test": "7C42D21B084288C0B8E44D71A72835A60877214E4BBA09A47258DACE795317A8"
 }
