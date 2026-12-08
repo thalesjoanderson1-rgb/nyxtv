@@ -1,12 +1,12 @@
 {
-  "versionCode": 373,
-  "versionName": "1.0.373",
-  "versionCodeTest": 373,
-  "versionNameTest": "1.0.373-test",
-  "publishedAt": "2026-12-08T05:21:08.662Z",
-  "notes": "VOD: series juntam ate 60 temporadas, cada episodio leva todas as midias disponiveis como fonte alternativa e o limite do catalogo EveryCine subiu para 4000",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=373",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=373",
-  "sha256": "352868867AC8CBABF8D759C986FBFA9E376E83CD74A86A217FCBE296B7CE0E7D",
-  "sha256Test": "D78EAC7A3E0AF8202589F8BF521706F92F0DDD434A1EC738AC4AF42F526BC95F"
+  "versionCode": 374,
+  "versionName": "1.0.374",
+  "versionCodeTest": 374,
+  "versionNameTest": "1.0.374-test",
+  "publishedAt": "2026-12-08T20:12:05.111Z",
+  "notes": "Remove a multitransmissao do painel da mini e corrige o relogio da etiqueta de fonte (atualiza a cada segundo e volta a andar ao trocar de fonte)",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=374",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=374",
+  "sha256": "269147227A349B215DA3C9E997341A98BEC2B80E7B45FC2D9034C2333C5BDB8D",
+  "sha256Test": "DC16157B9CB3E9F78AF446E09C653699B84B7ED696D44FA192644E4FBBD05C81"
 }
