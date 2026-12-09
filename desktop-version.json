@@ -1,7 +1,7 @@
 {
   "version": "1.0.370",
   "publishedAt": "2026-12-09T23:36:25.591Z",
-  "notes": "NyxTV Windows 1.0.370: atualizacao online pelo proprio app, download com SHA-256 e instalador integrado. Inclui clique simples com previa, duplo clique em tela cheia, arraste/roda do mouse, atalhos e configuracao de janela.",
+  "notes": "NyxTV Windows 1.0.370: atualização online pelo próprio app, download com SHA-256 e instalador integrado. Inclui clique simples com prévia, duplo clique em tela cheia, arraste/roda do mouse, atalhos e configuração de janela.",
   "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.370/NyxTV-Setup-1.0.370.exe",
   "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.370/NyxTV-1.0.370-portable.exe",
   "sha256": "779084A118AAC5C21371B240A5A4BD4FF01B4FC3BDC2607F71F84C17C0981FC5",
