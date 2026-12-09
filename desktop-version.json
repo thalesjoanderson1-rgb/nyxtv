@@ -1,9 +1,9 @@
 {
-  "version": "1.0.370",
-  "publishedAt": "2026-12-09T23:36:25.591Z",
-  "notes": "NyxTV Windows 1.0.370: atualização online pelo próprio app, download com SHA-256 e instalador integrado. Inclui clique simples com prévia, duplo clique em tela cheia, arraste/roda do mouse, atalhos e configuração de janela.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.370/NyxTV-Setup-1.0.370.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.370/NyxTV-1.0.370-portable.exe",
-  "sha256": "779084A118AAC5C21371B240A5A4BD4FF01B4FC3BDC2607F71F84C17C0981FC5",
-  "size": 86054894
+  "version": "1.0.371",
+  "publishedAt": "2026-12-09T23:55:13.233Z",
+  "notes": "NyxTV Windows 1.0.371: corrige o player de filmes/séries (VOD). Agora o clique pausa e retoma, a barra de progresso é arrastável, ←/→ pula 10 segundos (Shift = 30s) e Home/End vão ao começo/fim. O play/pause e a barra aparecem no player do Windows, com confirmação de SHA-256 na atualização online.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.371/NyxTV-Setup-1.0.371.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.371/NyxTV-1.0.371-portable.exe",
+  "sha256": "88D1412CACFC9E6B00A66886574ECCA77F7539A42AE476556E740CF211A6D494",
+  "size": 86056840
 }
