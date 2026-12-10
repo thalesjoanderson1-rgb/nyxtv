@@ -1,9 +1,9 @@
 {
-  "version": "1.0.371",
-  "publishedAt": "2026-12-09T23:55:13.233Z",
-  "notes": "NyxTV Windows 1.0.371: corrige o player de filmes/séries (VOD). Agora o clique pausa e retoma, a barra de progresso é arrastável, ←/→ pula 10 segundos (Shift = 30s) e Home/End vão ao começo/fim. O play/pause e a barra aparecem no player do Windows, com confirmação de SHA-256 na atualização online.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.371/NyxTV-Setup-1.0.371.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.371/NyxTV-1.0.371-portable.exe",
-  "sha256": "88D1412CACFC9E6B00A66886574ECCA77F7539A42AE476556E740CF211A6D494",
-  "size": 86056840
+  "version": "1.0.372",
+  "publishedAt": "2026-12-10T00:56:08.627Z",
+  "notes": "NyxTV Windows 1.0.372: corrige o VOD que voltava ao início ao avançar muito. O player agora dá folga ao buffer durante o seek e, se precisar reconectar, tenta voltar ao ponto em que você estava em vez de recomeçar do zero. Mantém pausa, barra arrastável, ←/→ 10s, Shift 30s e Home/End.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.372/NyxTV-Setup-1.0.372.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.372/NyxTV-1.0.372-portable.exe",
+  "sha256": "7AD5E5835B2DEC303A4945AA93371D303E1D865F378A48B017A87A07A043335D",
+  "size": 86057874
 }
