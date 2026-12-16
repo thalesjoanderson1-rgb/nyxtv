@@ -1,9 +1,9 @@
 {
-  "version": "1.0.374",
-  "publishedAt": "2026-12-16T21:01:48.804Z",
-  "notes": "NyxTV Windows 1.0.374: adiciona o botão Trocar fonte (atalho S) para alternar manualmente entre as fontes do canal, com contador no HUD. Melhora a qualidade do HLS: seleção de nível (Auto/1080p/720p/480p) quando a fonte oferece vários níveis, buffer maior, estimativa inicial de 3 Mbps e sem limitar pelo tamanho da janela. Atalho Q para qualidade.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.374/NyxTV-Setup-1.0.374.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.374/NyxTV-1.0.374-portable.exe",
-  "sha256": "7D75F5FC2F24B11997C0058D68BBB7B79A3CB0748721FD09B056968FB9506F0B",
-  "size": 86060691
+  "version": "1.0.375",
+  "publishedAt": "2026-12-16T21:13:25.221Z",
+  "notes": "NyxTV Windows 1.0.375: no player em tela cheia, o botão OK (Enter) troca a fonte do canal ao vivo. No VOD, OK pausa/retoma. Mantém o botão Trocar fonte, os atalhos S e Q e a melhoria de qualidade HLS (Auto/1080p/720p/480p quando a fonte oferece vários níveis).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.375/NyxTV-Setup-1.0.375.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.375/NyxTV-1.0.375-portable.exe",
+  "sha256": "C90A025A279892EC25BF85E7C600821A3DC231E19D196C56834413B133169A68",
+  "size": 86060801
 }
