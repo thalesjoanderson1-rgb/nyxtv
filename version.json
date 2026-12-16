@@ -1,12 +1,12 @@
 {
-  "versionCode": 374,
-  "versionName": "1.0.374",
-  "versionCodeTest": 374,
-  "versionNameTest": "1.0.374-test",
-  "publishedAt": "2026-12-08T20:12:05.111Z",
-  "notes": "Remove a multitransmissao do painel da mini e corrige o relogio da etiqueta de fonte (atualiza a cada segundo e volta a andar ao trocar de fonte)",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=374",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=374",
-  "sha256": "269147227A349B215DA3C9E997341A98BEC2B80E7B45FC2D9034C2333C5BDB8D",
-  "sha256Test": "DC16157B9CB3E9F78AF446E09C653699B84B7ED696D44FA192644E4FBBD05C81"
+  "versionCode": 375,
+  "versionName": "1.0.375",
+  "versionCodeTest": 375,
+  "versionNameTest": "1.0.375-test",
+  "publishedAt": "2026-12-16T21:31:14.296Z",
+  "notes": "Atualiza a lista de canais (729 canais, 3 novos e 480 fontes novas) e melhora a qualidade de imagem no player: 4K, fallback de decodificador, adaptação de qualidade e buffer maior no VOD.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=375",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=375",
+  "sha256": "2A9344E01B1DDE4E0E8EA45D6382B16F021A6C1FA84C245B41C5E485BEBA9FC9",
+  "sha256Test": "E6D967FA9C4537698340F576286E698D863730D93F99AE06E89D91A48A290BEE"
 }
