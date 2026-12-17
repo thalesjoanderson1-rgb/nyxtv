@@ -1,9 +1,9 @@
 {
-  "version": "1.0.375",
-  "publishedAt": "2026-12-16T21:13:25.221Z",
-  "notes": "NyxTV Windows 1.0.375: no player em tela cheia, o botão OK (Enter) troca a fonte do canal ao vivo. No VOD, OK pausa/retoma. Mantém o botão Trocar fonte, os atalhos S e Q e a melhoria de qualidade HLS (Auto/1080p/720p/480p quando a fonte oferece vários níveis).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.375/NyxTV-Setup-1.0.375.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.375/NyxTV-1.0.375-portable.exe",
-  "sha256": "C90A025A279892EC25BF85E7C600821A3DC231E19D196C56834413B133169A68",
-  "size": 86060801
+  "version": "1.0.376",
+  "publishedAt": "2026-12-17T19:30:50.602Z",
+  "notes": "NyxTV Windows 1.0.376: provedor Velo Play - canais ao vivo atualizados em runtime (login/refresh automatico, 478 canais: 455 fontes extras + 22 canais novos), EPG do Velo na grade e catalogo VOD completo (23.681 titulos) com detalhes/episodios/links ao vivo. Grupos de canais reorganizados.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.376/NyxTV-Setup-1.0.376.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.376/NyxTV-1.0.376-portable.exe",
+  "sha256": "02B534A4692C923A5497C112EF20656871C88F947028775E866BB8485D43B0BD",
+  "size": 86826428
 }
