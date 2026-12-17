@@ -1,12 +1,12 @@
 {
-  "versionCode": 375,
-  "versionName": "1.0.375",
-  "versionCodeTest": 375,
-  "versionNameTest": "1.0.375-test",
-  "publishedAt": "2026-12-16T21:31:14.296Z",
-  "notes": "Atualiza a lista de canais (729 canais, 3 novos e 480 fontes novas) e melhora a qualidade de imagem no player: 4K, fallback de decodificador, adaptação de qualidade e buffer maior no VOD.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=375",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=375",
-  "sha256": "2A9344E01B1DDE4E0E8EA45D6382B16F021A6C1FA84C245B41C5E485BEBA9FC9",
-  "sha256Test": "E6D967FA9C4537698340F576286E698D863730D93F99AE06E89D91A48A290BEE"
+  "versionCode": 376,
+  "versionName": "1.0.376",
+  "versionCodeTest": 376,
+  "versionNameTest": "1.0.376-test",
+  "publishedAt": "2026-12-17T19:30:50.602Z",
+  "notes": "NyxTV 1.0.376: adiciona o Velo Play como provedor - canais ao vivo (455 fontes extras + 22 canais novos, 478 canais), catalogo VOD completo (23.681 titulos: filmes, series e animes) com links resolvidos na hora e grupos de canais reorganizados (TV Aberta, Esportes, Filmes 24h, Series 24h, Documentarios, Infantil, Noticias e Variedades).",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=376",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=376",
+  "sha256": "34222D1D9EA1F19A89413A2B9EAB7C52C6E2E113047DF8825CCA695A14A5061D",
+  "sha256Test": "E76815CE9675780E624DDD3E52836A7646183AC8ED097F77FF7B08EA5E9B16BA"
 }
