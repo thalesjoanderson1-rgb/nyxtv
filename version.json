@@ -1,12 +1,12 @@
 {
-  "versionCode": 377,
-  "versionName": "1.0.377",
-  "versionCodeTest": 377,
-  "versionNameTest": "1.0.377-test",
-  "publishedAt": "2026-12-18T14:58:23.295Z",
-  "notes": "NyxTV 1.0.377: verificacao das fontes - URLs ativas vao para a frente (zapping mais rapido), fontes fora do ar ficam no fim e canal sem fonte e marcado como fora do ar (41 no total, 23 deles tem fonte pelo Velo Play); catalogo Velo atualizado (23.844 titulos: 16.230 filmes, 6.027 series, 1.587 animes) e canais Velo agora 471 (A FAZENDA 18 saiu do Velo); EPG e ao vivo do Velo seguem ativos.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=377",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=377",
-  "sha256": "8AD41908C684B63017CBF4E6D5EB55C83A487516BF1CCD199D995FF324F94B3F",
-  "sha256Test": "DC39C773A01F559C5A4167C353B11C952F0B235286E9D048BC23617F79BB0030"
+  "versionCode": 378,
+  "versionName": "1.0.378",
+  "versionCodeTest": 378,
+  "versionNameTest": "1.0.378-test",
+  "publishedAt": "2026-12-18T18:55:53.170Z",
+  "notes": "NyxTV 1.0.378: corrige a atualizacao automatica (build de teste agora usa versionCodeTest/versionNameTest e so o apkTest; valida SHA-256 do APK baixado; HTTPS; abre a permissao de instalar apps desconhecidos no Android 8+; banner com foco em Instalar agora e controle funcionando; nao permite downloads duplicados e so confirma depois de abrir o instalador) e corrige a tela de Ajustes (abre sem reiniciar previa/varrer canais, sem blur, navegacao D-pad com focus trap e anel de foco, BACK fecha e devolve foco pra home).",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=378",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=378",
+  "sha256": "528E6CB256BCF5EBA7416A047D59144C162347B067E376A1AF2410B812A3281F",
+  "sha256Test": "42FD68832AEFAA9CDE7746F7324C65000847A6A4EE7B5BE84E6B4AC0814ABE49"
 }
