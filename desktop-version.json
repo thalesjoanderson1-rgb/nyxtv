@@ -1,9 +1,11 @@
 {
-  "version": "1.0.377",
-  "publishedAt": "2026-12-18T14:58:23.295Z",
-  "notes": "NyxTV Windows 1.0.377: verificacao das fontes (URLs ativas na frente, mortas no fim, canais sem fonte marcados), Velo Play ao vivo/EPG dinamicos e catalogo VOD Velo atualizado (23.844 titulos: 16.230 filmes, 6.027 series, 1.587 animes).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.377/NyxTV-Setup-1.0.377.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.377/NyxTV-1.0.377-portable.exe",
-  "sha256": "E5D7B8AF4887664A05A73751DF34D11E9AE021039DF5C27839DF62DBD78DA78A",
-  "size": 86832967
+  "version": "1.0.378",
+  "publishedAt": "2026-12-18T18:55:53.170Z",
+  "notes": "NyxTV Windows 1.0.378: atualizacao automatica mais segura e robusta (manifesto e Setup baixados com TLS validado; confere tamanho e SHA-256 do arquivo; limite de 300 MB durante o download; suporte a atualizar o portable; checagem periodica a cada 6h).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.378/NyxTV-Setup-1.0.378.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.378/NyxTV-1.0.378-portable.exe",
+  "sha256": "1902ECD163408D4B8EA074817578FC4C8455A032E88D9757281C00F538CBBE27",
+  "size": 86833540,
+  "portableSha256": "5F3B677BFD1557BA69EC586FA923A63C3D161AE7285CEE2F9FE0DE7752068EDE",
+  "portableSize": 86442054
 }
