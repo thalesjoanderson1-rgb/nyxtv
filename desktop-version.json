@@ -1,9 +1,9 @@
 {
-  "version": "1.0.376",
-  "publishedAt": "2026-12-17T19:30:50.602Z",
-  "notes": "NyxTV Windows 1.0.376: provedor Velo Play - canais ao vivo atualizados em runtime (login/refresh automatico, 478 canais: 455 fontes extras + 22 canais novos), EPG do Velo na grade e catalogo VOD completo (23.681 titulos) com detalhes/episodios/links ao vivo. Grupos de canais reorganizados.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.376/NyxTV-Setup-1.0.376.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.376/NyxTV-1.0.376-portable.exe",
-  "sha256": "02B534A4692C923A5497C112EF20656871C88F947028775E866BB8485D43B0BD",
-  "size": 86826428
+  "version": "1.0.377",
+  "publishedAt": "2026-12-18T14:58:23.295Z",
+  "notes": "NyxTV Windows 1.0.377: verificacao das fontes (URLs ativas na frente, mortas no fim, canais sem fonte marcados), Velo Play ao vivo/EPG dinamicos e catalogo VOD Velo atualizado (23.844 titulos: 16.230 filmes, 6.027 series, 1.587 animes).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.377/NyxTV-Setup-1.0.377.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.377/NyxTV-1.0.377-portable.exe",
+  "sha256": "E5D7B8AF4887664A05A73751DF34D11E9AE021039DF5C27839DF62DBD78DA78A",
+  "size": 86832967
 }
