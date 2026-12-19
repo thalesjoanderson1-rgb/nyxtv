@@ -1,12 +1,12 @@
 {
-  "versionCode": 378,
-  "versionName": "1.0.378",
-  "versionCodeTest": 378,
-  "versionNameTest": "1.0.378-test",
-  "publishedAt": "2026-12-18T18:55:53.170Z",
-  "notes": "NyxTV 1.0.378: corrige a atualizacao automatica (build de teste agora usa versionCodeTest/versionNameTest e so o apkTest; valida SHA-256 do APK baixado; HTTPS; abre a permissao de instalar apps desconhecidos no Android 8+; banner com foco em Instalar agora e controle funcionando; nao permite downloads duplicados e so confirma depois de abrir o instalador) e corrige a tela de Ajustes (abre sem reiniciar previa/varrer canais, sem blur, navegacao D-pad com focus trap e anel de foco, BACK fecha e devolve foco pra home).",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=378",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=378",
-  "sha256": "528E6CB256BCF5EBA7416A047D59144C162347B067E376A1AF2410B812A3281F",
-  "sha256Test": "42FD68832AEFAA9CDE7746F7324C65000847A6A4EE7B5BE84E6B4AC0814ABE49"
+  "versionCode": 379,
+  "versionName": "1.0.379",
+  "versionCodeTest": 379,
+  "versionNameTest": "1.0.379-test",
+  "publishedAt": "2026-12-19T15:52:43.778Z",
+  "notes": "NyxTV 1.0.379: aba Jogos sincronizada - canais do Every Cine renovam e sao aplicados na mesma sessao (canais e jogos), jogos com canal fora do cache (Canal 1/3/4) buscam o link na hora em vez de ficar sem fonte, e a lista de jogos e re-sincronizada quando os canais atualizam.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=379",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=379",
+  "sha256": "88B82247F6F247D0AB7475121ACB923AB0A8AB39E202BE4888F3B36541C11A24",
+  "sha256Test": "D875FEC86525505A0475478C99A1D0331C56396EEE32DCA297B22AA67E7E4E53"
 }
