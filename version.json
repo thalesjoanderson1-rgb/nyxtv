@@ -1,12 +1,12 @@
 {
-  "versionCode": 380,
-  "versionName": "1.0.380",
-  "versionCodeTest": 380,
-  "versionNameTest": "1.0.380-test",
-  "publishedAt": "2026-12-19T17:19:34.818Z",
-  "notes": "NyxTV 1.0.380: em tela cheia com o canal aberto (sem mini/overlay), o botao OK do controle troca para a proxima fonte manualmente.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=380",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=380",
-  "sha256": "636C9F2E498A8046007FB9D97C51B4A234234CD74C626DF7C865A8D2B054E003",
-  "sha256Test": "E46B7AF4763F52F942EDE32AAD91A9348AB685D05AE359ED98CC0B6CDD4D7A69"
+  "versionCode": 381,
+  "versionName": "1.0.381",
+  "versionCodeTest": 381,
+  "versionNameTest": "1.0.381-test",
+  "publishedAt": "2026-12-21T02:12:41.488Z",
+  "notes": "NyxTV 1.0.381: catalogo VOD sem as fontes quebradas (Hyper e Tomate removidos); animes dublados (animesdigital) voltaram a tocar.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=381",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=381",
+  "sha256": "3399A5FA6F041D6F4AC39749529B00AA58B393D39B47CF59348A4264CCD53A94",
+  "sha256Test": "63266E4994EF6BAA329CEE27EED55B1AB56EA6FCC89353BEFE2CEB8ADDD34FAD"
 }
