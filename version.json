@@ -1,12 +1,12 @@
 {
-  "versionCode": 381,
-  "versionName": "1.0.381",
-  "versionCodeTest": 381,
-  "versionNameTest": "1.0.381-test",
-  "publishedAt": "2026-12-21T02:12:41.488Z",
-  "notes": "NyxTV 1.0.381: catalogo VOD sem as fontes quebradas (Hyper e Tomate removidos); animes dublados (animesdigital) voltaram a tocar.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=381",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=381",
-  "sha256": "3399A5FA6F041D6F4AC39749529B00AA58B393D39B47CF59348A4264CCD53A94",
-  "sha256Test": "63266E4994EF6BAA329CEE27EED55B1AB56EA6FCC89353BEFE2CEB8ADDD34FAD"
+  "versionCode": 382,
+  "versionName": "1.0.382",
+  "versionCodeTest": 382,
+  "versionNameTest": "1.0.382-test",
+  "publishedAt": "2026-12-22T00:49:28.670Z",
+  "notes": "NyxTV 1.0.382: Hyper de volta (17.888 filmes/series) com o protocolo novo do app; episodios duplicados do catalogo base limpos.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=382",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=382",
+  "sha256": "C53A3676CCBFE010C55FECF7ED0B77951D651E6C4B2F6825F94BDD027F8DE00B",
+  "sha256Test": "68716552F5C732DFAF28654CC439C892322E67788C39C56887D7C0A98CC437C0"
 }
