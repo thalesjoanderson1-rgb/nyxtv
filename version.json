@@ -1,12 +1,12 @@
 {
-  "versionCode": 382,
-  "versionName": "1.0.382",
-  "versionCodeTest": 382,
-  "versionNameTest": "1.0.382-test",
-  "publishedAt": "2026-12-22T00:49:28.670Z",
-  "notes": "NyxTV 1.0.382: Hyper de volta (17.888 filmes/series) com o protocolo novo do app; episodios duplicados do catalogo base limpos.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=382",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=382",
-  "sha256": "C53A3676CCBFE010C55FECF7ED0B77951D651E6C4B2F6825F94BDD027F8DE00B",
-  "sha256Test": "68716552F5C732DFAF28654CC439C892322E67788C39C56887D7C0A98CC437C0"
+  "versionCode": 383,
+  "versionName": "1.0.383",
+  "versionCodeTest": 383,
+  "versionNameTest": "1.0.383-test",
+  "publishedAt": "2026-12-22T01:39:05.571Z",
+  "notes": "NyxTV 1.0.383: Velo completo — infantil agora inclui as subcategorias (Disney, Filmes/Séries de Desenhos) que faltavam no 'Todos'; cache do Velo renovado sozinho.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=383",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=383",
+  "sha256": "D6EEE89E4D62330C7631CCB017826EAE6FBFE1F220A21B1AC892170070C31114",
+  "sha256Test": "D079EC0EA4D9349B745C0F77D3BAF15FB0737795850867255CB0844A40C988A3"
 }
