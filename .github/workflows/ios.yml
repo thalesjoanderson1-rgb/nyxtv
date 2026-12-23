@@ -1,0 +1,40 @@
+name: ios-build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios.yml"
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar XcodeGen
+        run: brew install xcodegen
+
+      - name: Gerar projeto Xcode
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Compilar (sem assinatura)
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild -project NyxTV.xcodeproj -scheme NyxTV -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build 2>&1 | tail -80
+
+      - name: Empacotar IPA
+        working-directory: ios
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/NyxTV.app Payload/
+          zip -qry NyxTV.ipa Payload
+          ls -la NyxTV.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NyxTV-ipa
+          path: ios/NyxTV.ipa
