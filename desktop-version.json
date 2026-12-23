@@ -1,11 +1,11 @@
 {
-  "version": "1.0.378",
-  "publishedAt": "2026-12-18T18:55:53.170Z",
-  "notes": "NyxTV Windows 1.0.378: atualizacao automatica mais segura e robusta (manifesto e Setup baixados com TLS validado; confere tamanho e SHA-256 do arquivo; limite de 300 MB durante o download; suporte a atualizar o portable; checagem periodica a cada 6h).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.378/NyxTV-Setup-1.0.378.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.378/NyxTV-1.0.378-portable.exe",
-  "sha256": "1902ECD163408D4B8EA074817578FC4C8455A032E88D9757281C00F538CBBE27",
-  "size": 86833540,
-  "portableSha256": "5F3B677BFD1557BA69EC586FA923A63C3D161AE7285CEE2F9FE0DE7752068EDE",
-  "portableSize": 86442054
+  "version": "1.0.379",
+  "publishedAt": "2026-12-23T03:20:16.330Z",
+  "notes": "NyxTV Windows 1.0.379: VOD muito mais completo — catalogo Velo atualizado (24.152 titulos, inclui infantil completo), Hyper de volta (17.888 titulos, protocolo novo) e EveryCine (615 filmes/series/animes) — todos tocando pelo servidor local, com retomada de onde parou.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.379/NyxTV-Setup-1.0.379.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.379/NyxTV-1.0.379-portable.exe",
+  "sha256": "F25F1DE89DEB321979D62A4EB7DD7F0244A12B1C66CDD5BECA8543A4EB2D9166",
+  "size": 89024471,
+  "portableSha256": "0AAB69884D929E4D9983A995277DB5100CF635452F98FC2239B387B2B1B88F67",
+  "portableSize": 88632991
 }
