@@ -1,11 +1,11 @@
 {
-  "version": "1.0.380",
-  "publishedAt": "2026-12-23T04:08:38.900Z",
-  "notes": "NyxTV Windows 1.0.380: opcao Dublado / Legendado no detalhe do VOD (o botao ativo fica verde e a preferencia fica salva) — vale para titulos com as duas faixas (Hyper: dublado x legendado); junto vai o VOD completo da 1.0.379 (Velo 24.152, Hyper 17.888, EveryCine 615).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.380/NyxTV-Setup-1.0.380.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.380/NyxTV-1.0.380-portable.exe",
-  "sha256": "D47B70FE434DE857FE3A93795F87134594A52B9F29EA24443F76DF389CC54509",
-  "size": 89024723,
-  "portableSha256": "FB84255AD3602DEC94E5FB796CEEB68B0229640979E91B83D3121650D0D8268D",
-  "portableSize": 88633245
+  "version": "1.0.381",
+  "publishedAt": "2026-12-23T04:24:59.639Z",
+  "notes": "NyxTV Windows 1.0.381: busca no catálogo por tipo (filme/série/anime) com acento-insensível e o campo não perde mais o foco ao digitar; Filmes/Séries/Animes abrem a grade dentro da home (igual Android, sem tela 'Catálogo' separada); títulos repetidos de fontes diferentes viram UM card só (o repetido vira fonte extra e o que é novo vira episódio novo — ex.: Black Clover 182 eps com 4 fontes); clique repetido não empilha mais detalhe; Dublado/Legendado no detalhe (Hyper dub x sub).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.381/NyxTV-Setup-1.0.381.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.381/NyxTV-1.0.381-portable.exe",
+  "sha256": "1A357B26AD186E6553C0CD2FE99978DE7E59D2A08FB7FC4020C4AC444FB748AF",
+  "size": 89026974,
+  "portableSha256": "40A80CDEC2998DD6BD04448A65054F7F86F3E726B7196C81121D4DDFFF45531E",
+  "portableSize": 88635495
 }
