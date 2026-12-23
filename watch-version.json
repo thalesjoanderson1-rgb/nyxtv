@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3-watch",
-  "versionCode": 4,
-  "publishedAt": "2026-12-23T06:44:49.730Z",
-  "notes": "NyxTV Watch 1.0.3: visual de lista igual a tela Canais do app (categorias Canais/Filmes/Series/Animes + chips de grupo e linhas com logo/capa, nome e subtitulo, sem hero/fileiras); VOD completo (17.888 titulos Hyper) com episodios, Dublado/Legendado, Continuar de mm:ss, ultimo assistido, auto-proximo ao terminar, busca, volume boost +0/+6/+12/+18 dB e player com barra de progresso. Nao altera os APKs de celular/TV.",
+  "version": "1.0.4-watch",
+  "versionCode": 5,
+  "publishedAt": "2026-12-23T06:52:42.279Z",
+  "notes": "NyxTV Watch 1.0.4: visual de lista igual a tela Canais do app (categorias Canais/Filmes/Series/Animes + chips de grupo e linhas com logo/capa, nome e subtitulo, sem hero/fileiras); VOD completo (17.888 titulos Hyper) com episodios, Dublado/Legendado, Continuar de mm:ss, ultimo assistido, auto-proximo ao terminar, busca, volume boost +0/+6/+12/+18 dB e player com barra de progresso. Corrige assets VOD embutidos (o build anterior nao conseguia ler o catalogo). Nao altera os APKs de celular/TV.",
   "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-Watch.apk",
-  "sha256": "A9D0CFA0D804BB4ADF5384EE2B2C3EE649F3D17077D1370A302DF141FB613D83",
-  "size": 18547775,
+  "sha256": "91DB022C71BEE439D340C7BF7356C160F13553D2234A69D7824587B85FA62FCA",
+  "size": 18524433,
   "minSdk": 23
 }
