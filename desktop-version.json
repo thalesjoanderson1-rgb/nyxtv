@@ -1,11 +1,11 @@
 {
-  "version": "1.0.381",
-  "publishedAt": "2026-12-23T04:24:59.639Z",
-  "notes": "NyxTV Windows 1.0.381: busca no catálogo por tipo (filme/série/anime) com acento-insensível e o campo não perde mais o foco ao digitar; Filmes/Séries/Animes abrem a grade dentro da home (igual Android, sem tela 'Catálogo' separada); títulos repetidos de fontes diferentes viram UM card só (o repetido vira fonte extra e o que é novo vira episódio novo — ex.: Black Clover 182 eps com 4 fontes); clique repetido não empilha mais detalhe; Dublado/Legendado no detalhe (Hyper dub x sub).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.381/NyxTV-Setup-1.0.381.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.381/NyxTV-1.0.381-portable.exe",
-  "sha256": "1A357B26AD186E6553C0CD2FE99978DE7E59D2A08FB7FC4020C4AC444FB748AF",
-  "size": 89026974,
-  "portableSha256": "40A80CDEC2998DD6BD04448A65054F7F86F3E726B7196C81121D4DDFFF45531E",
-  "portableSize": 88635495
+  "version": "1.0.382",
+  "publishedAt": "2026-12-23T04:46:17.139Z",
+  "notes": "NyxTV Windows 1.0.382: barra de progresso do VOD agora arrasta e busca com o mouse (aplicava só no fim e o valor voltava antes do seek); catálogo dentro da home, busca por tipo, títulos repetidos fundidos (fonte extra / episódio novo) e Dublado/Legendado seguem da 1.0.381; títulos repetidos de fontes diferentes viram UM card só (o repetido vira fonte extra e o que é novo vira episódio novo — ex.: Black Clover 182 eps com 4 fontes); clique repetido não empilha mais detalhe; Dublado/Legendado no detalhe (Hyper dub x sub).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.382/NyxTV-Setup-1.0.382.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.382/NyxTV-1.0.382-portable.exe",
+  "sha256": "B937C2CDF9EA3A252E7FB47FC2FC2FDBEC8CC90124B2BB5897907771C2EF22B1",
+  "size": 89027095,
+  "portableSha256": "E3BCE4475E71C5BDB3A0F0B039D165B852AE8E50B162AAFDEAB8F38DA9734D61",
+  "portableSize": 88635622
 }
