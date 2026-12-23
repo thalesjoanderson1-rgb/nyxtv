@@ -1,12 +1,12 @@
 {
-  "versionCode": 389,
-  "versionName": "1.0.389",
-  "versionCodeTest": 389,
-  "versionNameTest": "1.0.389-test",
-  "publishedAt": "2026-12-23T04:53:51.125Z",
-  "notes": "NyxTV 1.0.389: splash do Android 12+ agora mostra o N do NyxTV em pe (o sistema girava o icone por causa do app em paisagem e ficava parecendo um K/Z); resto igual a 1.0.388.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=389",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=389",
-  "sha256": "FB48AA6804C0EFFA04B115D4F5169DD0BF89947612AFC19AD71F6D2381E0A9C9",
-  "sha256Test": "5441166F79AFE79079E31F5CE3C47158528BA3C2B59B27E1952F9587542DEDBC"
+  "versionCode": 390,
+  "versionName": "1.0.390",
+  "versionCodeTest": 390,
+  "versionNameTest": "1.0.390-test",
+  "publishedAt": "2026-12-23T06:21:14.664Z",
+  "notes": "NyxTV 1.0.390: no VOD, voltar do player mantém o detalhe na mesma temporada/rolagem (ex.: Temporada 5), marca o último episódio assistido com selo 'último' e 'Continuar T5E3', e toca o próximo episódio automaticamente quando um termina.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=390",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=390",
+  "sha256": "A588B82C3ADBB0271CD0EC44868BC272960F694C39021E09F48D0A17E115CCFC",
+  "sha256Test": "AB273F50D3A4905B9BE7E6C7067EAA0A2C8499C6C691B2407EB5A7D36AA26343"
 }
