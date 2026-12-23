@@ -1,12 +1,12 @@
 {
-  "versionCode": 384,
-  "versionName": "1.0.384",
-  "versionCodeTest": 384,
-  "versionNameTest": "1.0.384-test",
-  "publishedAt": "2026-12-23T01:35:49.833Z",
-  "notes": "NyxTV 1.0.384: animesonlinecc atualizado (2.009 animes / 39.696 eps; 35 animes ganharam episodios) e agora o catalogo do animesonlinecc atualiza sozinho no app (aocc.json + aocc-vod.ndjson.gz).",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=384",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=384",
-  "sha256": "E364E7996CF06674B85EA3E0C5958DCD6D9A2A1DABD8FAA49D0FA946559C32B0",
-  "sha256Test": "77613979C257D5C2762445970CD8544158ACCC6FB5BD4D021AC36A7B28B2D214"
+  "versionCode": 385,
+  "versionName": "1.0.385",
+  "versionCodeTest": 385,
+  "versionNameTest": "1.0.385-test",
+  "publishedAt": "2026-12-23T02:24:51.110Z",
+  "notes": "NyxTV 1.0.385: VOD melhorado pra tablet/celular/controle — arrastar a barra pra avancar, 2 toques nas laterais +-10s, retomar de onde parou (filmes corrigido), app sempre em paisagem e controle (setas/OK/BACK midia) funcionando dentro do VOD.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=385",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=385",
+  "sha256": "0CA524BAB6AB2B00AC4AE2CC37F0128D8FE5259665145F810F2B938713A976F0",
+  "sha256Test": "FF133CADEBBBF3E1E6D71D9F7E301ED0A4411D28B3365FEB5FDD5CF9DEBE5400"
 }
