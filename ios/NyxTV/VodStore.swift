@@ -1,6 +1,5 @@
 import SwiftUI
 
-@MainActor
 final class VodStore: ObservableObject {
     @Published var canais: [Canal] = []
     @Published var vod: [VodItem] = []
@@ -9,20 +8,21 @@ final class VodStore: ObservableObject {
     private let base = "https://thalesjoanderson1-rgb.github.io/nyxtv"
     private var iniciado = false
 
+    @MainActor
     func carregar() async {
         if iniciado { return }
         iniciado = true
-        async let c: () = carregarCanais()
-        async let v: () = carregarVod()
-        _ = await c
-        _ = await v
+        async let c: Void = carregarCanais()
+        async let v: Void = carregarVod()
+        _ = await (c, v)
         carregando = false
     }
 
+    @MainActor
     private func carregarCanais() async {
         guard let url = URL(string: base + "/channels.json") else { return }
-        guard let (d, h) = try? await httpData(URLRequest(url: url)), h.statusCode < 400 else { return }
-        guard let o = try? JSONSerialization.jsonObject(with: d) as? [String: Any],
+        guard let resp = try? await httpData(URLRequest(url: url)), resp.1.statusCode < 400 else { return }
+        guard let o = try? JSONSerialization.jsonObject(with: resp.0) as? [String: Any],
               let lista = o["channels"] as? [[String: Any]] else { return }
         var out: [Canal] = []
         for c in lista {
@@ -35,6 +35,7 @@ final class VodStore: ObservableObject {
         self.canais = out
     }
 
+    @MainActor
     private func carregarVod() async {
         async let veloTask = VeloApi.shared.carregarCatalogo()
         async let ecTask = EveryCineApi.shared.carregarCatalogo()
@@ -44,6 +45,7 @@ final class VodStore: ObservableObject {
         self.vod = velo + hiper + ec
     }
 
+    @MainActor
     private func carregarHiper() async -> [VodItem] {
         let fm = FileManager.default
         guard let caches = fm.urls(for: .cachesDirectory, in: .userDomainMask).first else { return [] }
