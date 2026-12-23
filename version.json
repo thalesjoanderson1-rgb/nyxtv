@@ -1,12 +1,12 @@
 {
-  "versionCode": 385,
-  "versionName": "1.0.385",
-  "versionCodeTest": 385,
-  "versionNameTest": "1.0.385-test",
-  "publishedAt": "2026-12-23T02:24:51.110Z",
-  "notes": "NyxTV 1.0.385: VOD melhorado pra tablet/celular/controle — arrastar a barra pra avancar, 2 toques nas laterais +-10s, retomar de onde parou (filmes corrigido), app sempre em paisagem e controle (setas/OK/BACK midia) funcionando dentro do VOD.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=385",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=385",
-  "sha256": "0CA524BAB6AB2B00AC4AE2CC37F0128D8FE5259665145F810F2B938713A976F0",
-  "sha256Test": "FF133CADEBBBF3E1E6D71D9F7E301ED0A4411D28B3365FEB5FDD5CF9DEBE5400"
+  "versionCode": 386,
+  "versionName": "1.0.386",
+  "versionCodeTest": 386,
+  "versionNameTest": "1.0.386-test",
+  "publishedAt": "2026-12-23T03:07:57.557Z",
+  "notes": "NyxTV 1.0.386: corrigido o Dublado/Legendado no detalhe (a tela recriada continuava presa no BACK); preferencia segue valendo no Hyper (dublado x legendado) e fica salva.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=386",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=386",
+  "sha256": "C0862F5FB1C08CABA750DF2CD800D3A5B12BC677A0114B4EAEACB8CBF56C6054",
+  "sha256Test": "290B0700CCFEE9AFFD16C43EFCD7A58161B58CDC5937FEF9626A9BF624E9A7E3"
 }
