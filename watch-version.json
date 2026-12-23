@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0-watch",
+  "versionCode": 1,
+  "publishedAt": "2026-12-23T05:27:50.087Z",
+  "notes": "NyxTV Watch: APK exclusivo para relogio Android (ex.: S12A) — lista de canais compacta, busca, favoritos, troca de categoria e player com botoes grandes, failover de fontes e D-pad. Nao altera os APKs de celular/TV.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-Watch.apk",
+  "sha256": "14EB63BCE9005F803710CD7829D1A64D043B977797D0884378525BA7700F642A",
+  "size": 15750706,
+  "minSdk": 23
+}
