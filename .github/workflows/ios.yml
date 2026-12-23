@@ -1,4 +1,4 @@
-name: ios-build
+﻿name: ios-build
 
 on:
   workflow_dispatch:
@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
 
@@ -38,3 +38,4 @@ jobs:
         with:
           name: NyxTV-ipa
           path: ios/NyxTV.ipa
+
