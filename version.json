@@ -1,12 +1,12 @@
 {
-  "versionCode": 388,
-  "versionName": "1.0.388",
-  "versionCodeTest": 388,
-  "versionNameTest": "1.0.388-test",
-  "publishedAt": "2026-12-23T04:45:23.951Z",
-  "notes": "NyxTV 1.0.388: splash do Android 12+ agora mostra o N do NyxTV (antes aparecia um K); repetidos fundidos e demais novidades da 1.0.387 seguem.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=388",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=388",
-  "sha256": "2FE78568245C8FBB0B461CBA748FA3BB8816FF478B2D3083E3AE6D6134E1B33F",
-  "sha256Test": "8B1EE0C755247A8D7270D68E7D86405D119567179B65E0CF2981D9566393B2A0"
+  "versionCode": 389,
+  "versionName": "1.0.389",
+  "versionCodeTest": 389,
+  "versionNameTest": "1.0.389-test",
+  "publishedAt": "2026-12-23T04:53:51.125Z",
+  "notes": "NyxTV 1.0.389: splash do Android 12+ agora mostra o N do NyxTV em pe (o sistema girava o icone por causa do app em paisagem e ficava parecendo um K/Z); resto igual a 1.0.388.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=389",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=389",
+  "sha256": "FB48AA6804C0EFFA04B115D4F5169DD0BF89947612AFC19AD71F6D2381E0A9C9",
+  "sha256Test": "5441166F79AFE79079E31F5CE3C47158528BA3C2B59B27E1952F9587542DEDBC"
 }
