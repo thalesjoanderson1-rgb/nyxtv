@@ -1,12 +1,12 @@
 {
-  "versionCode": 383,
-  "versionName": "1.0.383",
-  "versionCodeTest": 383,
-  "versionNameTest": "1.0.383-test",
-  "publishedAt": "2026-12-22T01:39:05.571Z",
-  "notes": "NyxTV 1.0.383: Velo completo — infantil agora inclui as subcategorias (Disney, Filmes/Séries de Desenhos) que faltavam no 'Todos'; cache do Velo renovado sozinho.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=383",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=383",
-  "sha256": "D6EEE89E4D62330C7631CCB017826EAE6FBFE1F220A21B1AC892170070C31114",
-  "sha256Test": "D079EC0EA4D9349B745C0F77D3BAF15FB0737795850867255CB0844A40C988A3"
+  "versionCode": 384,
+  "versionName": "1.0.384",
+  "versionCodeTest": 384,
+  "versionNameTest": "1.0.384-test",
+  "publishedAt": "2026-12-23T01:35:49.833Z",
+  "notes": "NyxTV 1.0.384: animesonlinecc atualizado (2.009 animes / 39.696 eps; 35 animes ganharam episodios) e agora o catalogo do animesonlinecc atualiza sozinho no app (aocc.json + aocc-vod.ndjson.gz).",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=384",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=384",
+  "sha256": "E364E7996CF06674B85EA3E0C5958DCD6D9A2A1DABD8FAA49D0FA946559C32B0",
+  "sha256Test": "77613979C257D5C2762445970CD8544158ACCC6FB5BD4D021AC36A7B28B2D214"
 }
