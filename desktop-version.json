@@ -1,11 +1,11 @@
 {
-  "version": "1.0.384",
-  "publishedAt": "2026-12-23T21:41:57.310Z",
-  "notes": "NyxTV Windows 1.0.384: clicar num FILME no catálogo agora abre o detalhe (pôster, sinopse, botões Dublado/Legendado e Assistir) em vez de tocar direto sem opção de áudio — igual ao celular; ao voltar do player o detalhe do filme também reabre. Obs.: o catálogo Hyper só tem faixa dublada na maioria dos títulos (a API não devolve fonte legendada), então Legendado só troca de verdade quando existe fonte sub; nos demais toca dublado. Tudo da 1.0.383 segue (voltar mantém temporada/rolagem, último episódio marcado, auto-próximo, busca, catálogo na home, repetidos fundidos, seek com mouse).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.384/NyxTV-Setup-1.0.384.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.384/NyxTV-1.0.384-portable.exe",
-  "sha256": "71E808ECD6D847A7D40EFDF55960CCE9A355941A65A6513C62BCAD19D7146EFB",
-  "size": 89028396,
-  "portableSha256": "E92792117904F3AC657320AE9933BF2CEA8C999FBEE8BE9F34F96DC0B12DF8D2",
-  "portableSize": 88636917
+  "version": "1.0.385",
+  "publishedAt": "2026-12-23T23:19:33.120Z",
+  "notes": "NyxTV Windows 1.0.385: entra o catálogo animesonlinecc (2.009 animes, legendados e dublados) no VOD; o player resolve aocc:// direto na página do episódio -> iframe do Blogger -> MP4 itag 18 com a legenda queimada (igual ao vídeo do site), via proxy IPv4 próprio; corrigido o formato 3gpp itag 13 que era pego antes e não tocava. Tudo da 1.0.384 segue (filme abre detalhe com Dublado/Legendado, voltar mantém temporada/rolagem, último ep marcado, auto-próximo).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.385/NyxTV-Setup-1.0.385.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.385/NyxTV-1.0.385-portable.exe",
+  "sha256": "5C0C413E736DC109A160723178D0AC6AE79EA5D9A696A7A223BAE9410EA4766B",
+  "size": 89550556,
+  "portableSha256": "5870A6BD748EB20BBFEFCAE18D4A1E4B4F7132E9019B5ABE2809FA39DF0916BD",
+  "portableSize": 89159078
 }
