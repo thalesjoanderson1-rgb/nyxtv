@@ -1,0 +1,65 @@
+name: aocc-sync
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Atualizar catálogo animesonlinecc
+        env:
+          AOCC_DIR: aocc-data
+          AOCC_TMP: ${{ runner.temp }}/aocc-tmp
+        run: node aocc-data/aocc-atualizar.mjs
+
+      - name: Validar catálogo
+        env:
+          AOCC_DIR: aocc-data
+          AOCC_TMP: ${{ runner.temp }}/aocc-tmp
+        run: node aocc-data/aocc-verificar.mjs
+
+      - name: Publicar se mudou
+        run: |
+          set -euo pipefail
+          node - <<'EOF'
+          const fs = require('fs');
+          const crypto = require('crypto');
+          const zlib = require('zlib');
+          const man = JSON.parse(fs.readFileSync('aocc-data/aocc-manifest.json', 'utf8'));
+          const nd = fs.readFileSync('aocc-data/aocc-vod.ndjson');
+          const sha = crypto.createHash('sha256').update(nd).digest('hex');
+          if (sha !== man.sha256) { console.error('sha do manifesto nao confere'); process.exit(1); }
+          let anterior = null;
+          try { anterior = JSON.parse(fs.readFileSync('aocc.json', 'utf8')); } catch {}
+          if (anterior && anterior.sha256 === sha) {
+            console.log('sem novidades (sha igual):', sha);
+            fs.appendFileSync(process.env.GITHUB_ENV, 'MUDOU=0\n');
+          } else {
+            fs.copyFileSync('aocc-data/aocc-manifest.json', 'aocc.json');
+            fs.writeFileSync('aocc-vod.ndjson.gz', zlib.gzipSync(nd, { level: 9 }));
+            fs.appendFileSync(process.env.GITHUB_ENV, 'MUDOU=1\n');
+            console.log('catalogo mudou:', String((anterior && anterior.sha256) || 'nenhum').slice(0, 12), '->', sha.slice(0, 12), '| animes', man.count, '| eps', man.episodes);
+          }
+          EOF
+
+      - name: Commitar mudanças
+        if: env.MUDOU == '1'
+        run: |
+          git config user.name "nyxtv-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add aocc.json aocc-vod.ndjson.gz aocc-data
+          git commit -m "aocc: catalogo atualizado ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git push
