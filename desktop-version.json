@@ -1,11 +1,11 @@
 {
-  "version": "1.0.383",
-  "publishedAt": "2026-12-23T06:23:10.631Z",
-  "notes": "NyxTV Windows 1.0.383: no VOD, voltar do player reabre o detalhe na mesma temporada e rolagem em que voce estava (ex.: Temporada 5), marca o ultimo episodio assistido (selo 'ultimo visto' na lista) e toca o proximo episodio automaticamente quando um termina; temporada escolhida fica salva por titulo. 1.0.382 (seek com mouse, busca, catalogo na home, repetidos fundidos) segue junto.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.383/NyxTV-Setup-1.0.383.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.383/NyxTV-1.0.383-portable.exe",
-  "sha256": "B6F80D91997A9B1BEA97D5E880F10AD21D25A2E044EB3FFE9F23AE0E9130C300",
-  "size": 89028380,
-  "portableSha256": "9977C83508BDA34B1272393CA9FDC427A73596DBA8AD0A67F0EADAFA2806EE39",
-  "portableSize": 88636901
+  "version": "1.0.384",
+  "publishedAt": "2026-12-23T21:41:57.310Z",
+  "notes": "NyxTV Windows 1.0.384: clicar num FILME no catálogo agora abre o detalhe (pôster, sinopse, botões Dublado/Legendado e Assistir) em vez de tocar direto sem opção de áudio — igual ao celular; ao voltar do player o detalhe do filme também reabre. Obs.: o catálogo Hyper só tem faixa dublada na maioria dos títulos (a API não devolve fonte legendada), então Legendado só troca de verdade quando existe fonte sub; nos demais toca dublado. Tudo da 1.0.383 segue (voltar mantém temporada/rolagem, último episódio marcado, auto-próximo, busca, catálogo na home, repetidos fundidos, seek com mouse).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.384/NyxTV-Setup-1.0.384.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.384/NyxTV-1.0.384-portable.exe",
+  "sha256": "71E808ECD6D847A7D40EFDF55960CCE9A355941A65A6513C62BCAD19D7146EFB",
+  "size": 89028396,
+  "portableSha256": "E92792117904F3AC657320AE9933BF2CEA8C999FBEE8BE9F34F96DC0B12DF8D2",
+  "portableSize": 88636917
 }
