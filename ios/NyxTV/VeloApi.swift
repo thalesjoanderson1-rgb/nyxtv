@@ -247,7 +247,7 @@ actor VeloApi {
     // MARK: - Play
 
     func resolver(_ fonte: String) async -> [Fonte] {
-        let id = String(fonte.replacingOccurrences(of: "vl-play://", with: "").split(separator: "|").first ?? "")
+        let id = fonte.replacingOccurrences(of: "vl-play://", with: "").components(separatedBy: "|").first ?? ""
         if id.isEmpty { return [] }
         guard let pi = try? await chamar("GET", "/mar/v1/asset/\(id)/playinfo"),
               let info = pi["info"] as? [String: Any],
