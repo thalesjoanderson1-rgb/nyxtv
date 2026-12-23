@@ -1,12 +1,12 @@
 {
-  "versionCode": 390,
-  "versionName": "1.0.390",
-  "versionCodeTest": 390,
-  "versionNameTest": "1.0.390-test",
-  "publishedAt": "2026-12-23T06:21:14.664Z",
-  "notes": "NyxTV 1.0.390: no VOD, voltar do player mantém o detalhe na mesma temporada/rolagem (ex.: Temporada 5), marca o último episódio assistido com selo 'último' e 'Continuar T5E3', e toca o próximo episódio automaticamente quando um termina.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=390",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=390",
-  "sha256": "A588B82C3ADBB0271CD0EC44868BC272960F694C39021E09F48D0A17E115CCFC",
-  "sha256Test": "AB273F50D3A4905B9BE7E6C7067EAA0A2C8499C6C691B2407EB5A7D36AA26343"
+  "versionCode": 391,
+  "versionName": "1.0.391",
+  "versionCodeTest": 391,
+  "versionNameTest": "1.0.391-test",
+  "publishedAt": "2026-12-23T23:19:07.854Z",
+  "notes": "NyxTV 1.0.391: animes legendados do animesonlinecc (aocc) agora resolvem direto pela página do episódio -> iframe do Blogger -> MP4 itag 18 com a legenda queimada (antes pegava o 3gpp itag 13/preview sem legenda e via WebView). Igual ao vídeo do site. Resto igual a 1.0.390.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=391",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=391",
+  "sha256": "E458A53E07BD0E4AA3291C66E1EFFCA11A28E1D9235C222C157CD68A495EA4EB",
+  "sha256Test": "7F86DA1DE58F6F4D8BB53CDD77EDA9E263A2F526751EE50C95588759F1034515"
 }
