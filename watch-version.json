@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4-watch",
-  "versionCode": 5,
-  "publishedAt": "2026-12-23T06:52:42.279Z",
-  "notes": "NyxTV Watch 1.0.4: visual de lista igual a tela Canais do app (categorias Canais/Filmes/Series/Animes + chips de grupo e linhas com logo/capa, nome e subtitulo, sem hero/fileiras); VOD completo (17.888 titulos Hyper) com episodios, Dublado/Legendado, Continuar de mm:ss, ultimo assistido, auto-proximo ao terminar, busca, volume boost +0/+6/+12/+18 dB e player com barra de progresso. Corrige assets VOD embutidos (o build anterior nao conseguia ler o catalogo). Nao altera os APKs de celular/TV.",
+  "version": "1.0.5-watch",
+  "versionCode": 6,
+  "publishedAt": "2026-12-23T13:02:15.392Z",
+  "notes": "NyxTV Watch 1.0.5: volume boost agora funciona de verdade — ganho aplicado direto nos samples PCM pelo AudioProcessor do ExoPlayer (+6/+12/+18 dB, multiplica a onda e clipa acima do máximo, funciona em canal e VOD); antes usava LoudnessEnhancer que não pegava no aparelho. Visual de lista + VOD completo seguem da 1.0.4. Nao altera os APKs de celular/TV.",
   "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-Watch.apk",
-  "sha256": "91DB022C71BEE439D340C7BF7356C160F13553D2234A69D7824587B85FA62FCA",
-  "size": 18524433,
+  "sha256": "3F84FCBFA13CC397EF09DFB6313A146B47D816DCF3232E87D86AADE44D7C39C4",
+  "size": 18524435,
   "minSdk": 23
 }
