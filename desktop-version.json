@@ -1,11 +1,11 @@
 {
-  "version": "1.0.379",
-  "publishedAt": "2026-12-23T03:20:16.330Z",
-  "notes": "NyxTV Windows 1.0.379: VOD muito mais completo — catalogo Velo atualizado (24.152 titulos, inclui infantil completo), Hyper de volta (17.888 titulos, protocolo novo) e EveryCine (615 filmes/series/animes) — todos tocando pelo servidor local, com retomada de onde parou.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.379/NyxTV-Setup-1.0.379.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.379/NyxTV-1.0.379-portable.exe",
-  "sha256": "F25F1DE89DEB321979D62A4EB7DD7F0244A12B1C66CDD5BECA8543A4EB2D9166",
-  "size": 89024471,
-  "portableSha256": "0AAB69884D929E4D9983A995277DB5100CF635452F98FC2239B387B2B1B88F67",
-  "portableSize": 88632991
+  "version": "1.0.380",
+  "publishedAt": "2026-12-23T04:08:38.900Z",
+  "notes": "NyxTV Windows 1.0.380: opcao Dublado / Legendado no detalhe do VOD (o botao ativo fica verde e a preferencia fica salva) — vale para titulos com as duas faixas (Hyper: dublado x legendado); junto vai o VOD completo da 1.0.379 (Velo 24.152, Hyper 17.888, EveryCine 615).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.380/NyxTV-Setup-1.0.380.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.380/NyxTV-1.0.380-portable.exe",
+  "sha256": "D47B70FE434DE857FE3A93795F87134594A52B9F29EA24443F76DF389CC54509",
+  "size": 89024723,
+  "portableSha256": "FB84255AD3602DEC94E5FB796CEEB68B0229640979E91B83D3121650D0D8268D",
+  "portableSize": 88633245
 }
