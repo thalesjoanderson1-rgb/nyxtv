@@ -1,12 +1,12 @@
 {
-  "versionCode": 386,
-  "versionName": "1.0.386",
-  "versionCodeTest": 386,
-  "versionNameTest": "1.0.386-test",
-  "publishedAt": "2026-12-23T03:07:57.557Z",
-  "notes": "NyxTV 1.0.386: corrigido o Dublado/Legendado no detalhe (a tela recriada continuava presa no BACK); preferencia segue valendo no Hyper (dublado x legendado) e fica salva.",
-  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=386",
-  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=386",
-  "sha256": "C0862F5FB1C08CABA750DF2CD800D3A5B12BC677A0114B4EAEACB8CBF56C6054",
-  "sha256Test": "290B0700CCFEE9AFFD16C43EFCD7A58161B58CDC5937FEF9626A9BF624E9A7E3"
+  "versionCode": 387,
+  "versionName": "1.0.387",
+  "versionCodeTest": 387,
+  "versionNameTest": "1.0.387-test",
+  "publishedAt": "2026-12-23T04:35:20.806Z",
+  "notes": "NyxTV 1.0.387: titulos repetidos de fontes diferentes (ex.: Black Clover em Hyper/Velo/EveryCine/M3U) viram UM card so — o repetido entra como fonte extra e o que e novo vira episodio novo.",
+  "apk": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV.apk?v=387",
+  "apkTest": "https://thalesjoanderson1-rgb.github.io/nyxtv/NyxTV-teste.apk?v=387",
+  "sha256": "B1141679F444DF044891CB748AAE6F16BA47F21F6B93785C8D41C4358B8C7A22",
+  "sha256Test": "8D9A81E72259A8297EAE44520800439D85612B1828CA2D2F23C47323F90DEEC0"
 }
