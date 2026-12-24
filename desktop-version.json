@@ -1,11 +1,11 @@
 {
-  "version": "1.0.389",
-  "publishedAt": "2026-12-24T00:53:50.480Z",
-  "notes": "NyxTV Windows 1.0.389: ícones/logos dos canais corrigidos — o proxy de imagens (/api/escudo) agora segue redirecionamentos (ESPN 5 e ESPN 6 usavam http://i.ibb.co que redireciona para https e voltava HTML 200, aparecendo o quadrinho de imagem quebrada); agora vêm os PNGs certos. Logos que falham de vez (ex.: TV Difusão 404, MBC/Cinturão/NickOnline domínio morto) viram as iniciais do canal em vez de imagem quebrada. Ícone do exe (1.0.388), canais 722 na ordem original, DNS normal e VOD aocc/detalhe/auto-próximo seguem.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.389/NyxTV-Setup-1.0.389.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.389/NyxTV-1.0.389-portable.exe",
-  "sha256": "D636850F7216D24FB39D319C1D0107DE2C31E35D909D3DBC21DEAD611DA8C338",
-  "size": 89703942,
-  "portableSha256": "3424D60FD8C532A0ACE1EB36C62C2E558ED6AE8032EA42FF48B3344F6AE93651",
-  "portableSize": 89312453
+  "version": "1.0.390",
+  "publishedAt": "2026-12-24T00:59:04.512Z",
+  "notes": "NyxTV Windows 1.0.390: logos dos canais nos cards corrigidos de vez — antes o CSS do Windows forçava object-fit: cover (SPORTV/SPORTV 4/ESPN apareciam cortados/zoom) e logos de letras escuras em fundo transparente sumiam no card escuro (SPORTV 2 e 3 em branco). Agora o logo aparece inteiro (contain) e o app mede a luminância da imagem: logo escuro ganha fundo claro no card; logo claro fica no fundo escuro; quem falha de vez vira as iniciais do canal. Redirecionamentos de logo (ESPN 5/6), ícone do exe (388), canais na ordem original, DNS normal e VOD aocc/detalhe/auto-próximo seguem.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.390/NyxTV-Setup-1.0.390.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.390/NyxTV-1.0.390-portable.exe",
+  "sha256": "7C4062A65BAA40EE2AD39B570C96643D071A492037A7258546493C97137A783A",
+  "size": 89703025,
+  "portableSha256": "E43F486CA208A5255D13D19B3C9559DC8FB1E9C1A0C639E5F09D15549D0E2FF1",
+  "portableSize": 89311547
 }
