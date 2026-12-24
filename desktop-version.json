@@ -1,11 +1,11 @@
 {
-  "version": "1.0.385",
-  "publishedAt": "2026-12-23T23:19:33.120Z",
-  "notes": "NyxTV Windows 1.0.385: entra o catálogo animesonlinecc (2.009 animes, legendados e dublados) no VOD; o player resolve aocc:// direto na página do episódio -> iframe do Blogger -> MP4 itag 18 com a legenda queimada (igual ao vídeo do site), via proxy IPv4 próprio; corrigido o formato 3gpp itag 13 que era pego antes e não tocava. Tudo da 1.0.384 segue (filme abre detalhe com Dublado/Legendado, voltar mantém temporada/rolagem, último ep marcado, auto-próximo).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.385/NyxTV-Setup-1.0.385.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.385/NyxTV-1.0.385-portable.exe",
-  "sha256": "5C0C413E736DC109A160723178D0AC6AE79EA5D9A696A7A223BAE9410EA4766B",
-  "size": 89550556,
-  "portableSha256": "5870A6BD748EB20BBFEFCAE18D4A1E4B4F7132E9019B5ABE2809FA39DF0916BD",
-  "portableSize": 89159078
+  "version": "1.0.386",
+  "publishedAt": "2026-12-24T00:31:12.171Z",
+  "notes": "NyxTV Windows 1.0.386: corrige os canais ao vivo — removido o ajuste global de DNS (ipv4first) que fazia o proxy dos canais tentar IPv4 em hosts que só respondem bem por IPv6 (Cloudflare/acaidopt/governosptx e afins), deixando a maioria sem abrir. O IPv4 forçado agora só vale no resolvedor/proxy do animesonlinecc (aocc), onde o googlevideo exige o mesmo IP. Canais e EPG voltam ao normal; VOD 1.0.385 segue (aocc legendado com legenda queimada, filme abre detalhe com Dublado/Legendado, voltar mantém temporada/rolagem, último ep marcado, auto-próximo).",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.386/NyxTV-Setup-1.0.386.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.386/NyxTV-1.0.386-portable.exe",
+  "sha256": "2C138FCEA5E995FF45733F6B8DDBF51844FA751EA861144B5A7BF6A8C4C14BA5",
+  "size": 89550428,
+  "portableSha256": "B31EC3D05E8E9E61A6C79198618CDAE560B7D62D67602E7C3028FA137F9BE868",
+  "portableSize": 89158947
 }
