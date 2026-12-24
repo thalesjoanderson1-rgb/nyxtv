@@ -1,11 +1,11 @@
 {
-  "version": "1.0.390",
-  "publishedAt": "2026-12-24T00:59:04.512Z",
-  "notes": "NyxTV Windows 1.0.390: logos dos canais nos cards corrigidos de vez — antes o CSS do Windows forçava object-fit: cover (SPORTV/SPORTV 4/ESPN apareciam cortados/zoom) e logos de letras escuras em fundo transparente sumiam no card escuro (SPORTV 2 e 3 em branco). Agora o logo aparece inteiro (contain) e o app mede a luminância da imagem: logo escuro ganha fundo claro no card; logo claro fica no fundo escuro; quem falha de vez vira as iniciais do canal. Redirecionamentos de logo (ESPN 5/6), ícone do exe (388), canais na ordem original, DNS normal e VOD aocc/detalhe/auto-próximo seguem.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.390/NyxTV-Setup-1.0.390.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.390/NyxTV-1.0.390-portable.exe",
-  "sha256": "7C4062A65BAA40EE2AD39B570C96643D071A492037A7258546493C97137A783A",
-  "size": 89703025,
-  "portableSha256": "E43F486CA208A5255D13D19B3C9559DC8FB1E9C1A0C639E5F09D15549D0E2FF1",
-  "portableSize": 89311547
+  "version": "1.0.391",
+  "publishedAt": "2026-12-24T01:05:15.286Z",
+  "notes": "NyxTV Windows 1.0.391: logos dos canais — o card agora escolhe fundo claro/escuro pela fração de pixels escuros do logo (antes a média de luminância deixava logos como Telecine Cult/Fun/Premium/Touch e Aratu On no card escuro, quase invisíveis). Também cobre Clube do Terror/Aratu (claro) e mantém HBO/BM&C/Comedy Central/J3News (escuro). Logo sempre inteiro (contain) e falha vira iniciais. Tudo da 390 (redirect ESPN5/6, ícone do exe, canais na ordem original, DNS normal, VOD aocc) segue.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.391/NyxTV-Setup-1.0.391.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.391/NyxTV-1.0.391-portable.exe",
+  "sha256": "C04FD53E4B1699E065F649703EEC54533375702A9855A224E8C696AD263340C3",
+  "size": 89702833,
+  "portableSha256": "9EC7616F23122FB60AF0A0E7E7BC34EAE8AC1FE9B96C06296E9D7F4942E30BB2",
+  "portableSize": 89311350
 }
