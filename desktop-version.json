@@ -1,11 +1,11 @@
 {
-  "version": "1.0.388",
-  "publishedAt": "2026-12-24T00:48:18.364Z",
-  "notes": "NyxTV Windows 1.0.388: ícone corrigido — o NyxTV.exe instalado estava com o ícone padrão do Electron (o atalho do Desktop/Iniciar e a barra de tarefas mostravam o átomo); agora o executável é editado com rcedit no build (afterPack) e recebe o ícone do NyxTV (app/icon.ico), igual ao instalador/portable. Tudo da 1.0.387 segue: canais 722 na ordem original (SPORTV/ESPN...), DNS normal, VOD com aocc legendado, detalhe de filme com áudio, voltar mantendo temporada, último ep e auto-próximo.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.388/NyxTV-Setup-1.0.388.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.388/NyxTV-1.0.388-portable.exe",
-  "sha256": "D2258A04E1868B407D024A62C4E7156EEC4E34E86DCA20FD87255C19EE00559B",
-  "size": 89704393,
-  "portableSha256": "E5995C592C358F0F15BEAA4CF6BD17DC19BBE94228E0966C80675672BDDD2519",
-  "portableSize": 89312891
+  "version": "1.0.389",
+  "publishedAt": "2026-12-24T00:53:50.480Z",
+  "notes": "NyxTV Windows 1.0.389: ícones/logos dos canais corrigidos — o proxy de imagens (/api/escudo) agora segue redirecionamentos (ESPN 5 e ESPN 6 usavam http://i.ibb.co que redireciona para https e voltava HTML 200, aparecendo o quadrinho de imagem quebrada); agora vêm os PNGs certos. Logos que falham de vez (ex.: TV Difusão 404, MBC/Cinturão/NickOnline domínio morto) viram as iniciais do canal em vez de imagem quebrada. Ícone do exe (1.0.388), canais 722 na ordem original, DNS normal e VOD aocc/detalhe/auto-próximo seguem.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.389/NyxTV-Setup-1.0.389.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.389/NyxTV-1.0.389-portable.exe",
+  "sha256": "D636850F7216D24FB39D319C1D0107DE2C31E35D909D3DBC21DEAD611DA8C338",
+  "size": 89703942,
+  "portableSha256": "3424D60FD8C532A0ACE1EB36C62C2E558ED6AE8032EA42FF48B3344F6AE93651",
+  "portableSize": 89312453
 }
