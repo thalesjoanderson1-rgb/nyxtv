@@ -1,11 +1,11 @@
 {
-  "version": "1.0.387",
-  "publishedAt": "2026-12-24T00:38:45.562Z",
-  "notes": "NyxTV Windows 1.0.387: restaura a organização dos canais dentro de cada grupo pela ordem original do channels.json (Esportes volta a começar em SPORTV, SPORTV 2, 3, 4, ESPN...; antes estava alfabético começando em Amazon/DAZN/Disney). 1.0.386 segue: DNS normal nos canais + VOD aocc legendado com legenda queimada, filme com detalhe/áudio, voltar mantém temporada, último ep e auto-próximo.",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.387/NyxTV-Setup-1.0.387.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.387/NyxTV-1.0.387-portable.exe",
-  "sha256": "296A23CCA66EE4561DE2A6BEFDDBDE6ECA07839018C91A3065CBEC7FF1AAA81C",
-  "size": 89550495,
-  "portableSha256": "50AB8951DEB36449A42217FFDE42534CF52A9B0F998FFA16C4B558E791EFB120",
-  "portableSize": 89159011
+  "version": "1.0.388",
+  "publishedAt": "2026-12-24T00:48:18.364Z",
+  "notes": "NyxTV Windows 1.0.388: ícone corrigido — o NyxTV.exe instalado estava com o ícone padrão do Electron (o atalho do Desktop/Iniciar e a barra de tarefas mostravam o átomo); agora o executável é editado com rcedit no build (afterPack) e recebe o ícone do NyxTV (app/icon.ico), igual ao instalador/portable. Tudo da 1.0.387 segue: canais 722 na ordem original (SPORTV/ESPN...), DNS normal, VOD com aocc legendado, detalhe de filme com áudio, voltar mantendo temporada, último ep e auto-próximo.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.388/NyxTV-Setup-1.0.388.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.388/NyxTV-1.0.388-portable.exe",
+  "sha256": "D2258A04E1868B407D024A62C4E7156EEC4E34E86DCA20FD87255C19EE00559B",
+  "size": 89704393,
+  "portableSha256": "E5995C592C358F0F15BEAA4CF6BD17DC19BBE94228E0966C80675672BDDD2519",
+  "portableSize": 89312891
 }
