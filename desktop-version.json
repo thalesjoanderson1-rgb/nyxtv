@@ -1,11 +1,11 @@
 {
-  "version": "1.0.386",
-  "publishedAt": "2026-12-24T00:31:12.171Z",
-  "notes": "NyxTV Windows 1.0.386: corrige os canais ao vivo — removido o ajuste global de DNS (ipv4first) que fazia o proxy dos canais tentar IPv4 em hosts que só respondem bem por IPv6 (Cloudflare/acaidopt/governosptx e afins), deixando a maioria sem abrir. O IPv4 forçado agora só vale no resolvedor/proxy do animesonlinecc (aocc), onde o googlevideo exige o mesmo IP. Canais e EPG voltam ao normal; VOD 1.0.385 segue (aocc legendado com legenda queimada, filme abre detalhe com Dublado/Legendado, voltar mantém temporada/rolagem, último ep marcado, auto-próximo).",
-  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.386/NyxTV-Setup-1.0.386.exe",
-  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.386/NyxTV-1.0.386-portable.exe",
-  "sha256": "2C138FCEA5E995FF45733F6B8DDBF51844FA751EA861144B5A7BF6A8C4C14BA5",
-  "size": 89550428,
-  "portableSha256": "B31EC3D05E8E9E61A6C79198618CDAE560B7D62D67602E7C3028FA137F9BE868",
-  "portableSize": 89158947
+  "version": "1.0.387",
+  "publishedAt": "2026-12-24T00:38:45.562Z",
+  "notes": "NyxTV Windows 1.0.387: restaura a organização dos canais dentro de cada grupo pela ordem original do channels.json (Esportes volta a começar em SPORTV, SPORTV 2, 3, 4, ESPN...; antes estava alfabético começando em Amazon/DAZN/Disney). 1.0.386 segue: DNS normal nos canais + VOD aocc legendado com legenda queimada, filme com detalhe/áudio, voltar mantém temporada, último ep e auto-próximo.",
+  "setup": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.387/NyxTV-Setup-1.0.387.exe",
+  "portable": "https://github.com/thalesjoanderson1-rgb/nyxtv/releases/download/windows-v1.0.387/NyxTV-1.0.387-portable.exe",
+  "sha256": "296A23CCA66EE4561DE2A6BEFDDBDE6ECA07839018C91A3065CBEC7FF1AAA81C",
+  "size": 89550495,
+  "portableSha256": "50AB8951DEB36449A42217FFDE42534CF52A9B0F998FFA16C4B558E791EFB120",
+  "portableSize": 89159011
 }
